@@ -1,0 +1,17 @@
+# defensible-space-rules
+
+> California wildfire defensible-space rules as open JSON data. Each rule has its zone (0-5, 5-30, 30-100 ft), the requirement, how binding it is (statute / regulation / emergency regulation / local ordinance / official guideline), whether it is in effect, an exact quote of the law, and the date it was last verified. By Inga Nakhmanson. Data CC-BY-4.0. Not legal advice.
+
+Status: pre-v0.1, rules in progress.
+
+## Data
+- [Rule schema](schema/rule.schema.json): every field explained
+- [State rules](data/ca/state.json): California statewide rules
+- [Source manifest](sources/manifest.json): citations, URLs, hashes, last amendment
+- [Statute text](sources/text/): full text of each source law
+
+## How to use
+- [README, section "For AI agents"](README.md): how to answer correctly from this data
+- Always give citation + quote, legal_force and status. "proposed" and "adopted_not_effective" are not enforceable.
+- If a city or county has no local file, say local rules are not covered yet.
+- Credit: "defensible-space-rules by Inga Nakhmanson"

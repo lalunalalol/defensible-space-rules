@@ -1,3 +1,82 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "ca-prc-4291",
+      "citation": "Cal. Pub. Res. Code § 4291",
+      "publisher": "California Legislative Information",
+      "authority": "official-gov",
+      "kind": "statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "retrieved_at": "2026-12-09T18:12:18.452Z",
+      "sha256": "6f24180d66f231d4136a697970690ed080738ab7a991b992ef7641c778120cad",
+      "chars": 9952,
+      "last_amended": "Amended by Stats. 2025, Ch. 731, Sec. 3. (AB 1455) Effective October 13, 2025.",
+      "text_file": "sources/text/ca-prc-4291.txt"
+    },
+    {
+      "id": "ca-prc-4291.3",
+      "citation": "Cal. Pub. Res. Code § 4291.3",
+      "publisher": "California Legislative Information",
+      "authority": "official-gov",
+      "kind": "statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.3",
+      "retrieved_at": "2026-12-09T18:12:21.561Z",
+      "sha256": "72c4b846e4ba5e88ff1d96df5cb77cff2d62ca92c2bd6b4052418efadc1910cf",
+      "chars": 1487,
+      "last_amended": "Amended by Stats. 2021, Ch. 133, Sec. 68. (SB 272) Effective July 23, 2021.",
+      "text_file": "sources/text/ca-prc-4291.3.txt"
+    },
+    {
+      "id": "ca-gov-51182",
+      "citation": "Cal. Gov. Code § 51182",
+      "publisher": "California Legislative Information",
+      "authority": "official-gov",
+      "kind": "statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "retrieved_at": "2026-12-09T18:12:24.428Z",
+      "sha256": "35347507b3d0634507dac7a8d17c2dacc351b36a57370832f978ba408bef3836",
+      "chars": 9209,
+      "last_amended": "Amended by Stats. 2025, Ch. 731, Sec. 1. (AB 1455) Effective October 13, 2025.",
+      "text_file": "sources/text/ca-gov-51182.txt"
+    },
+    {
+      "id": "ca-gov-51182.4",
+      "citation": "Cal. Gov. Code § 51182.4",
+      "publisher": "California Legislative Information",
+      "authority": "official-gov",
+      "kind": "statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.4",
+      "retrieved_at": "2026-12-09T18:12:26.472Z",
+      "sha256": "ea8bed8f4dc286bf76dd4df76387c1aa08c3920a737ab6e1084d551ed065fd0b",
+      "chars": 2240,
+      "last_amended": "Added by Stats. 2025, Ch. 731, Sec. 2. (AB 1455) Effective October 13, 2025.",
+      "text_file": "sources/text/ca-gov-51182.4.txt"
+    },
+    {
+      "id": "ca-gov-51189",
+      "citation": "Cal. Gov. Code § 51189",
+      "publisher": "California Legislative Information",
+      "authority": "official-gov",
+      "kind": "statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51189.",
+      "retrieved_at": "2026-12-09T18:12:29.966Z",
+      "sha256": "e1c055fcf96ea61c3edf225adb3bf9e1715e6c08ede4f5241c7edc711aa46abb",
+      "chars": 5726,
+      "last_amended": "Amended by Stats. 2021, Ch. 382, Sec. 5. (SB 63) Effective January 1, 2022.",
+      "text_file": "sources/text/ca-gov-51189.txt"
+    },
+    {
+      "id": "ca-civ-1102.19",
+      "citation": "Cal. Civ. Code § 1102.19",
+      "publisher": "California Legislative Information",
+      "authority": "official-gov",
+      "kind": "statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.19",
+      "retrieved_at": "2026-12-09T18:12:32.440Z",
+      "sha256": "e38553a26295b28bb135944acec7056b2037607a8a8f4958448089160cff1671",
+      "chars": 3777,
+      "last_amended": "Amended by Stats. 2020, Ch. 36, Sec. 12. (AB 3364) Effective January 1, 2021.",
+      "text_file": "sources/text/ca-civ-1102.19.txt"
+    }
+  ]
 }

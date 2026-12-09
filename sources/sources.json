@@ -1,0 +1,11 @@
+{
+  "note": "Sources fetched by scripts/fetch-sources.mjs. Each entry becomes sources/text/<id>.txt and a row in sources/manifest.json.",
+  "sources": [
+    { "id": "ca-prc-4291", "citation": "Cal. Pub. Res. Code § 4291", "publisher": "California Legislative Information", "authority": "official-gov", "kind": "statute", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291." },
+    { "id": "ca-prc-4291.3", "citation": "Cal. Pub. Res. Code § 4291.3", "publisher": "California Legislative Information", "authority": "official-gov", "kind": "statute", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.3" },
+    { "id": "ca-gov-51182", "citation": "Cal. Gov. Code § 51182", "publisher": "California Legislative Information", "authority": "official-gov", "kind": "statute", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182." },
+    { "id": "ca-gov-51182.4", "citation": "Cal. Gov. Code § 51182.4", "publisher": "California Legislative Information", "authority": "official-gov", "kind": "statute", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.4" },
+    { "id": "ca-gov-51189", "citation": "Cal. Gov. Code § 51189", "publisher": "California Legislative Information", "authority": "official-gov", "kind": "statute", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51189." },
+    { "id": "ca-civ-1102.19", "citation": "Cal. Civ. Code § 1102.19", "publisher": "California Legislative Information", "authority": "official-gov", "kind": "statute", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.19" }
+  ]
+}

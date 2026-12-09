@@ -59,8 +59,18 @@ for (const src of sources.filter((s) => !only || s.id === only)) {
     continue;
   }
   try {
-    await page.goto(src.url, { waitUntil: "domcontentloaded", timeout: 60_000 });
-    await page.waitForSelector(selector, { state: "attached", timeout: 45_000 });
+    // The first request of a session can land on the bot check; one retry usually passes it.
+    for (let attempt = 1; ; attempt++) {
+      try {
+        await page.goto(src.url, { waitUntil: "domcontentloaded", timeout: 60_000 });
+        await page.waitForSelector(selector, { state: "attached", timeout: 30_000 });
+        break;
+      } catch (e) {
+        if (attempt >= 3) throw e;
+        console.error(`${src.id}: attempt ${attempt} failed, retrying`);
+        await page.waitForTimeout(5000);
+      }
+    }
     const raw = await page.locator(selector).innerText();
     const text = normalize(raw);
     if (text.length < 200) throw new Error(`text too short (${text.length} chars), page may not be the law`);

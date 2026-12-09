@@ -1,5 +1,5 @@
 name: check-sources
-# Weekly: re-fetch every law source and compare to the stored hash.
+# Weekly, after the Legislature refreshes its bulk download on Sunday: re-fetch every law source and compare to the stored hash.
 # A change opens an issue for review (no data is changed automatically).
 on:
   schedule:

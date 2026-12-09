@@ -90,7 +90,7 @@ Rule IDs (`ca.state.z1.dead-vegetation`) never change meaning. When the law chan
 ```bash
 npm install
 npm test                   # schema, IDs, links, dates; plus fixture tests
-npm run fetch-sources      # re-download the law text (headless browser) and update hashes
+npm run fetch-sources      # re-download the law text (official bulk download; --browser to read the web pages) and update hashes
 npm run check-sources      # compare live law text to stored hashes; exit 3 if anything changed
 ```
 

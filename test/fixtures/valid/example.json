@@ -1,0 +1,69 @@
+[
+  {
+    "id": "xx.example.z1.dead-vegetation",
+    "jurisdiction": { "level": "state", "name": "Example State" },
+    "applies_to": { "responsibility_area": ["SRA"], "hazard_zone": ["any"] },
+    "zone": "1",
+    "distance_ft": { "from": 5, "to": 30 },
+    "requirement": "EXAMPLE ONLY. Remove dead vegetation.",
+    "measure": { "subject": "vegetation", "attribute": "dead", "operator": "=", "value": false },
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2020-01-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Example Code § 1(a)",
+      "url": "https://example.org/code/1",
+      "quote": "EXAMPLE ONLY. Not real law text.",
+      "source_id": "example-code-1"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Example: clear dead plants near the house.",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "xx.example-county.z1.dead-vegetation",
+    "jurisdiction": { "level": "county", "name": "Example County" },
+    "applies_to": { "responsibility_area": ["SRA", "LRA"], "hazard_zone": ["VHFHSZ"] },
+    "zone": "1",
+    "distance_ft": { "from": 5, "to": 50 },
+    "requirement": "EXAMPLE ONLY. Remove dead vegetation out to 50 feet.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2022-07-01",
+    "effective_to": null,
+    "overrides": "xx.example.z1.dead-vegetation",
+    "source": {
+      "citation": "Example County Code § 2",
+      "url": "https://example.org/county/2",
+      "quote": "EXAMPLE ONLY. Not real law text.",
+      "source_id": "example-county-2"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Example: the county extends the rule to 50 feet.",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "xx.example.z0.ember-resistant",
+    "jurisdiction": { "level": "state", "name": "Example State" },
+    "applies_to": { "responsibility_area": ["SRA", "LRA"], "hazard_zone": ["VHFHSZ"] },
+    "zone": "0",
+    "distance_ft": { "from": 0, "to": 5 },
+    "requirement": "EXAMPLE ONLY. Keep combustibles out of the first 5 feet.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Example Regs § 3",
+      "url": "https://example.org/regs/3",
+      "quote": "EXAMPLE ONLY. Not real law text.",
+      "source_id": "example-regs-3"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Example: a rule adopted but not yet in force.",
+    "last_verified": "2026-12-09"
+  }
+]

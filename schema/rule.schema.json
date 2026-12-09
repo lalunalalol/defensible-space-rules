@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/lalunalalol/defensible-space-rules/schema/rule.schema.json",
+  "title": "Defensible-space rule",
+  "description": "One legal or official requirement for defensible space around a structure, tied to its source.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "jurisdiction", "applies_to", "zone", "distance_ft", "requirement",
+    "legal_force", "status", "effective_from", "effective_to", "overrides",
+    "source", "photo_checkable", "plain_english", "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Permanent ID: <state>.<jurisdiction>.z<zone>.<slug>",
+      "pattern": "^[a-z]{2}\\.[a-z0-9-]+\\.z(0|1|2|all)\\.[a-z0-9-]+$"
+    },
+    "jurisdiction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "name"],
+      "properties": {
+        "level": { "enum": ["state", "county", "city", "district"] },
+        "name": { "type": "string", "minLength": 2 }
+      }
+    },
+    "applies_to": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["responsibility_area", "hazard_zone"],
+      "properties": {
+        "responsibility_area": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "enum": ["SRA", "LRA", "FRA"] }
+        },
+        "hazard_zone": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "enum": ["VHFHSZ", "HFHSZ", "MFHSZ", "any"] }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "zone": { "enum": ["0", "1", "2", "all"] },
+    "distance_ft": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "type": "number", "minimum": 0 },
+        "to": { "type": ["number", "null"], "minimum": 0 }
+      }
+    },
+    "requirement": { "type": "string", "minLength": 5 },
+    "measure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject", "attribute", "operator", "value"],
+      "properties": {
+        "subject": { "type": "string" },
+        "attribute": { "type": "string" },
+        "operator": { "enum": ["=", "!=", "<", "<=", ">", ">="] },
+        "value": { "type": ["number", "string", "boolean"] },
+        "unit": { "type": "string" }
+      }
+    },
+    "legal_force": {
+      "enum": ["statute", "regulation", "emergency_regulation", "local_ordinance", "official_guideline"]
+    },
+    "status": {
+      "enum": ["in_effect", "adopted_not_effective", "proposed", "superseded", "repealed"]
+    },
+    "effective_from": { "type": ["string", "null"], "format": "date" },
+    "effective_to": { "type": ["string", "null"], "format": "date" },
+    "overrides": { "type": ["string", "null"], "description": "ID of a rule this one replaces or tightens in its jurisdiction" },
+    "superseded_by": { "type": ["string", "null"] },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["citation", "url", "quote", "source_id"],
+      "properties": {
+        "citation": { "type": "string", "minLength": 3 },
+        "url": { "type": "string", "format": "uri" },
+        "quote": { "type": "string", "minLength": 10, "description": "Verbatim excerpt of the source" },
+        "source_id": { "type": "string", "description": "Key in sources/manifest.json (holds the hash)" },
+        "bill": { "type": "string", "description": "Bill number, for proposed rules" }
+      }
+    },
+    "photo_checkable": { "enum": ["yes", "partial", "no"] },
+    "plain_english": { "type": "string", "minLength": 5 },
+    "last_verified": { "type": "string", "format": "date" },
+    "reviewed_by": { "type": "string" }
+  }
+}

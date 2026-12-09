@@ -1,0 +1,23 @@
+{
+  "name": "defensible-space-rules",
+  "version": "0.0.0",
+  "private": true,
+  "description": "California defensible-space rules as open, cited, AI-ready data.",
+  "author": "Inga Nakhmanson",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

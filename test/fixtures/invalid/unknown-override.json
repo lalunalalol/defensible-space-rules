@@ -1,0 +1,38 @@
+[
+  {
+    "id": "xx.example-county.z1.dead-vegetation",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Example County"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA",
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 50
+    },
+    "requirement": "EXAMPLE ONLY. Remove dead vegetation out to 50 feet.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2022-07-01",
+    "effective_to": null,
+    "overrides": "xx.example.z1.dead-vegetation",
+    "source": {
+      "citation": "Example County Code \u00a7 2",
+      "url": "https://example.org/county/2",
+      "quote": "EXAMPLE ONLY. Not real law text.",
+      "source_id": "example-county-2"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Example: the county extends the rule to 50 feet.",
+    "last_verified": "2026-12-09"
+  }
+]

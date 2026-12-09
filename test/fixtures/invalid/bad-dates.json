@@ -1,0 +1,43 @@
+[
+  {
+    "id": "xx.example.z1.dead-vegetation",
+    "jurisdiction": {
+      "level": "state",
+      "name": "Example State"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 30
+    },
+    "requirement": "EXAMPLE ONLY. Remove dead vegetation.",
+    "measure": {
+      "subject": "vegetation",
+      "attribute": "dead",
+      "operator": "=",
+      "value": false
+    },
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2020-01-01",
+    "effective_to": "2019-01-01",
+    "overrides": null,
+    "source": {
+      "citation": "Example Code \u00a7 1(a)",
+      "url": "https://example.org/code/1",
+      "quote": "EXAMPLE ONLY. Not real law text.",
+      "source_id": "example-code-1"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Example: clear dead plants near the house.",
+    "last_verified": "2026-12-09"
+  }
+]

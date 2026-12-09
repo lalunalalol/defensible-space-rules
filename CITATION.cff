@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "defensible-space-rules: California defensible-space rules as open, cited data"
+authors:
+  - family-names: Nakhmanson
+    given-names: Inga
+repository-code: "https://github.com/lalunalalol/defensible-space-rules"
+license: CC-BY-4.0
+keywords:
+  - wildfire
+  - defensible space
+  - California
+  - PRC 4291
+  - open data
+  - MCP

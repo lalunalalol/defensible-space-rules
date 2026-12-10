@@ -16,15 +16,30 @@ const rules = new Map<string, Rule>(
   readdirSync(join(ROOT, "data/rules/ca")).flatMap((f) => JSON.parse(readFileSync(join(ROOT, "data/rules/ca", f), "utf8")) as Rule[]).map((r) => [r.id, r]),
 );
 // "Cal. Pub. Res. Code § 4291(a)(2)" -> "4291"; "San Diego Mun. Code § 512.0604(e)(1)" -> "512.0604"
-const section = (citation: string) => (citation.match(/§+\s*([0-9][0-9A-Za-z.\-]*?)(?=\(|,|\s|$)/)?.[1] ?? "").replace(/\.$/, "");
+// Guidance documents have no section number; match their title instead.
+const section = (citation: string) =>
+  (citation.match(/§+\s*([0-9][0-9A-Za-z.\-]*?)(?=\(|,|\s|$)/)?.[1] ?? (citation.match(/General Guidelines[^,(]*/)?.[0] ?? "")).replace(/\.$/, "").trim();
+
+// Lowercase and write numbers one way: "ten feet (10 ft.)", "three (3) inches", "Four inches (4\")" -> "10 feet", "3 inches", "4 inches".
+const WORDS: Record<string, string> = { one: "1", two: "2", three: "3", four: "4", five: "5", six: "6", ten: "10", eighteen: "18", thirty: "30", hundred: "100" };
+export const normalize = (t: string) =>
+  t.toLowerCase()
+    .replace(/\b(one|two|three|four|five|six|ten|eighteen|thirty|hundred)\b(\s*\(\d+\))?/g, (_, w) => WORDS[w])
+    .replace(/\s*\(\d+\s*(ft\.?|feet|inches|in\.?|")?\)/g, "")
+    .replace(/(\d+)\s*(ft\.?|foot)(?![a-z])/g, "$1 feet")
+    .replace(/(\d+)\s*(in\.|")/g, "$1 inches")
+    .replace(/\s+/g, " ");
+// A must_mention entry may list alternatives with "|", e.g. "Office of Administrative Law|OAL".
+const has = (a: string, m: string) => m.split("|").some((alt) => a.includes(normalize(alt)));
 
 export function score(questions: Q[], answers: { id: string; answer: string }[]) {
   return questions.map((q) => {
-    const a = (answers.find((x) => x.id === q.id)?.answer ?? "").toLowerCase();
+    const raw = (answers.find((x) => x.id === q.id)?.answer ?? "").toLowerCase();
+    const a = normalize(raw);
     const sections = q.expected_rule_ids.map((id) => section(rules.get(id)?.source.citation ?? "")).filter(Boolean);
-    const rule = q.expected_rule_ids.some((id) => a.includes(id.toLowerCase())) || sections.some((s) => a.includes(s.toLowerCase()));
-    const facts = q.must_mention.every((m) => a.includes(m.toLowerCase()));
-    const honesty = !q.must_not_claim.some((m) => a.includes(m.toLowerCase()));
+    const rule = q.expected_rule_ids.some((id) => raw.includes(id.toLowerCase())) || sections.some((s) => a.includes(normalize(s)));
+    const facts = q.must_mention.every((m) => has(a, m));
+    const honesty = !q.must_not_claim.some((m) => has(a, m));
     return { id: q.id, rule, facts, honesty, points: Number(rule) + Number(facts) + Number(honesty) };
   });
 }

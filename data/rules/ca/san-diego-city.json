@@ -1,0 +1,951 @@
+[
+  {
+    "id": "ca.san-diego-city.z0.no-ember-ignitable-landscaping-new",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "structures": [
+        "new"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No landscape materials likely to be ignited by embers within 5 feet of the structure: no ornamental or native plants, shrubs, fallen leaves or needles, weeds, or combustible mulch such as bark and wood chips.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(e)(1)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(1) No landscape materials that are likely to be ignited by embers are permitted within Zone 0. This includes ornamental or native plants, shrubs, fallen leaves and tree needles, weeds, and combustible mulches including bark and woodchips; and",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No plants, leaves, weeds or bark/wood-chip mulch within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New structures: building-permit applications on or after 2026-02-28.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z0.no-ember-ignitable-items-new",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "structures": [
+        "new"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No items likely to be ignited by embers within 5 feet of the structure, including combustible boards, timbers, firewood, petroleum-based products, window boxes and trellises.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(e)(2)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "No items that are likely to be ignited by embers are permitted within Zone 0, including combustible boards, timbers, firewood,",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No firewood, lumber, plastic items, window boxes or trellises within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New structures: building-permit applications on or after 2026-02-28.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z0.roof-gutters-and-under-decks-new",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "structures": [
+        "new"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the roof and rain gutters clear of leaves and needles, and keep the area under decks, balconies and stairs free of vegetation and combustible items.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(e)(2)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "The responsible person shall keep the roof and rain gutters clear of leaves and needles. The area under decks, balconies, and stairs shall be kept free from vegetation and combustible items.",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep the roof and gutters clean and nothing that can burn under decks or stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New structures: building-permit applications on or after 2026-02-28.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z0.no-ember-ignitable-landscaping-existing",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No landscape materials likely to be ignited by embers within 5 feet of the structure: no ornamental or native plants, shrubs, fallen leaves or needles, weeds, or combustible mulch such as bark and wood chips.",
+    "legal_force": "local_ordinance",
+    "status": "adopted_not_effective",
+    "effective_from": "2027-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(e)(1)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(1) No landscape materials that are likely to be ignited by embers are permitted within Zone 0. This includes ornamental or native plants, shrubs, fallen leaves and tree needles, weeds, and combustible mulches including bark and woodchips; and",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No plants, leaves, weeds or bark/wood-chip mulch within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. The Fire Code Official may set a compliance plan allowing more time.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z0.no-ember-ignitable-items-existing",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No items likely to be ignited by embers within 5 feet of the structure, including combustible boards, timbers, firewood, petroleum-based products, window boxes and trellises.",
+    "legal_force": "local_ordinance",
+    "status": "adopted_not_effective",
+    "effective_from": "2027-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(e)(2)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "No items that are likely to be ignited by embers are permitted within Zone 0, including combustible boards, timbers, firewood,",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No firewood, lumber, plastic items, window boxes or trellises within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. The Fire Code Official may set a compliance plan allowing more time.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z0.roof-gutters-and-under-decks-existing",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the roof and rain gutters clear of leaves and needles, and keep the area under decks, balconies and stairs free of vegetation and combustible items.",
+    "legal_force": "local_ordinance",
+    "status": "adopted_not_effective",
+    "effective_from": "2027-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(e)(2)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "The responsible person shall keep the roof and rain gutters clear of leaves and needles. The area under decks, balconies, and stairs shall be kept free from vegetation and combustible items.",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep the roof and gutters clean and nothing that can burn under decks or stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. The Fire Code Official may set a compliance plan allowing more time.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.zall.defensible-space-100ft",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Maintain defensible space by removing, clearing or modifying combustible vegetation and other flammable materials within 100 feet of all parts of any structure; where the structure is less than 100 feet from the property line, maintain the area between structure and property line.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(d)(1)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "A responsible person shall at all times maintain a defensible space zone(s) around a structure within a Wildland-Urban Interface Area by removing, clearing, or modifying combustible vegetation and other flammable materials from areas within 100 feet (30 480 mm) from all portions of any structure.",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep 100 feet around the house cleared and maintained (or up to your property line).",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z1.plants-under-4ft",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 30
+    },
+    "requirement": "In Zone 1 (5 to 30 feet), vegetation must be primarily low-growing and under 4 feet tall, except trees.",
+    "measure": {
+      "subject": "vegetation_non_tree",
+      "attribute": "height",
+      "operator": "<",
+      "value": 4,
+      "unit": "ft"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(f)(1)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(1) Vegetation within Zone 1 shall be primarily low-growing and less than 4 feet (1219 mm) in height except for trees; and",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 5 to 30 feet, keep plants (other than trees) mostly under 4 feet tall.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z1.transition-plants-2ft",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 10
+    },
+    "requirement": "In the transition area of Zone 1 (the first 5 feet beyond Zone 0, i.e. 5 to 10 feet from the structure), plants may not be taller than 2 feet.",
+    "measure": {
+      "subject": "vegetation",
+      "attribute": "height",
+      "operator": "<=",
+      "value": 2,
+      "unit": "ft"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(f)(5)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "Plants within this transitional zone shall not be greater than 2 feet (610 mm) in height.",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 5 to 10 feet, plants can be at most 2 feet tall.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z1.remove-dead-vegetation",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 30
+    },
+    "requirement": "Remove all dead and dying grass, plants, shrubs, trees, branches, leaves, weeds and needles from Zone 1.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(f)(2)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(2) The responsible person shall remove all dead and dying grass, plants, shrubs, trees, branches, leaves, weeds, and needles from Zone 1; and",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "From 5 to 30 feet, remove everything dead.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z1.tree-dripline-10ft",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 30
+    },
+    "requirement": "Trees in Zone 1 must be at least 10 feet from structures, measured from the drip line at maturity to the roofline or chimney/stovepipe outlet.",
+    "measure": {
+      "subject": "tree_dripline",
+      "attribute": "distance_to_roofline",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(f)(3)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(3) Trees within Zone 1 shall be located away from structures a minimum distance of 10 feet (3048 mm) as measured from the drip line of the tree at maturity to the roofline of a structure or chimney or stovepipe outlet; and",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Tree canopies (at full size) must stay 10 feet from the roof and chimney.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z1.firewood-outside-zone1",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 5,
+      "to": 30
+    },
+    "requirement": "Move exposed firewood piles out of Zone 1 unless completely enclosed in fire-resistant material.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(f)(4)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(4) Exposed firewood piles shall be relocated outside of Zone 1 unless they are completely enclosed in a fire-resistant material; and",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep firewood more than 30 feet from the house unless fully enclosed in a fire-resistant cover.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z2.grass-4in",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2 (30 to 100 feet), cut annual grasses and forbs to 4 inches or less (up to 18 inches allowed on slopes where needed to prevent erosion).",
+    "measure": {
+      "subject": "annual_grass",
+      "attribute": "height",
+      "operator": "<=",
+      "value": 4,
+      "unit": "in"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(g)(1)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(1) Annual grasses and forbs shall be cut down to a maximum height of 4 inches (102 mm);",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 30 to 100 feet, mow grass and weeds to 4 inches.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z2.dead-fuels-and-litter-3in",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2, remove dead and dying woody surface and aerial fuels; loose surface litter is allowed up to 3 inches deep.",
+    "measure": {
+      "subject": "surface_litter",
+      "attribute": "depth",
+      "operator": "<=",
+      "value": 3,
+      "unit": "in"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(g)(2)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "Dead and dying woody surface fuels and aerial fuels shall be removed; except loose surface litter, normally consisting of fallen leaves or needles, twigs, bark, cones, and small branches, shall be permitted to a maximum depth of 3 inches (76 mm);",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 30 to 100 feet, remove dead wood; leaf litter up to 3 inches deep is OK.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z2.woodpile-clearance",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Exposed wood piles in Zone 2 need at least 10 feet of clearance to bare mineral soil in all directions.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(g)(3)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(3) All exposed wood piles must have a minimum of 10 feet (3048 mm) of clearance, down to bare mineral soil, in all directions;",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Woodpiles need a 10-foot ring of bare dirt.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z2.plant-spacing",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2, horizontal and vertical spacing among shrubs and trees must follow Table 604.3.6(1): tree canopies 10/20/30 feet apart and shrubs 2/4/6 times their height apart for slopes of 0-20%/20-40%/over 40%; vertical gap between shrub top and lowest tree branches at least 3 times the shrub height.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(g)(4)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(4) Horizontal and vertical spacing among shrubs and trees must follow the spacing guidelines in Table 604.3.6 (1);",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Space trees and shrubs apart (wider on slopes), and keep tree branches well above shrubs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "In San Diego the plant spacing table is mandatory (part of the ordinance); at state level the same numbers are guidance.",
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z2.cut-half-of-tall-plants",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ",
+        "HFHSZ",
+        "MFHSZ"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas: state-identified Fire Hazard Severity Zones plus areas the Fire-Rescue Department designates (SDMC § 512.0302 adopts the City's Very High Fire Hazard Severity Zone map)."
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2, cut about 50% of plants over 24 inches tall down to 6 inches, and prune the remaining plants (non-native plants first).",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2026-02-28",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 512.0604(g)(5)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
+      "quote": "(5) Approximately 50% of the plants over 24 inches (610 mm) in height shall be cut and cleared to a height of 6 inches (125 mm) to achieve the spacing required in Table 604.3.6 (1).",
+      "source_id": "ca-san-diego-city-sdmc-512-06"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 30 to 100 feet, cut about half of the plants taller than 2 feet down to 6 inches.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.zall.brush-management-where-required",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Brush management is required on any public or private premises within 100 feet of a structure that contain native or naturalized vegetation.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2021-03-03",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 142.0412",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf",
+      "quote": "Brush management is required in all base zones on publicly or privately owned premises that are within 100 feet of a structure and contain native or naturalized vegetation.",
+      "source_id": "ca-san-diego-city-sdmc-142-04"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "If native brush grows within 100 feet of a building, that brush must be managed.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.zall.brush-zone-widths-35-65",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Brush management Zone One is 35 feet wide (next to the structure, typically pavement and irrigated planting) and Zone Two is 65 feet wide (thinned native vegetation), together not more than 100 feet.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2021-03-03",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 142.0412(c), Table 142-04H",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf",
+      "quote": "Zone One Width 35 ft. Zone Two Width 65 ft.",
+      "source_id": "ca-san-diego-city-sdmc-142-04"
+    },
+    "photo_checkable": "no",
+    "plain_english": "Brush management uses a 35-foot irrigated zone next to the building and a 65-foot thinned zone beyond it.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "These \"Zone One/Zone Two\" widths are not the same as the 0-5/5-30/30-100 ft zones in the Wildland-Urban Interface Code.",
+      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.z2.brush-zone-two-cut-half",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 35,
+      "to": 100
+    },
+    "requirement": "In brush management Zone Two, 50 percent of plants over 24 inches tall must be cut and cleared to a height of 6 inches.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2021-03-03",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 142.0412(h)(3)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf",
+      "quote": "(3) Within Zone Two, 50 percent of the plants over 24 inches in height shall be cut and cleared to a height of 6 inches.",
+      "source_id": "ca-san-diego-city-sdmc-142-04"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "In the outer brush zone, cut half of the plants taller than 2 feet down to 6 inches.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.zall.brush-nesting-season",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Brush management is prohibited in coastal sage scrub, maritime succulent scrub and coastal sage-chaparral habitats from March 1 through August 15, unless the City Manager documents it is consistent with the MSCP Subarea Plan.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2021-03-03",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 142.0412(d)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf",
+      "quote": "(d) Brush management activities are prohibited within coastal sage scrub, maritime succulent scrub, and coastal sage-chaparral habitats from March 1 through August 15",
+      "source_id": "ca-san-diego-city-sdmc-142-04"
+    },
+    "photo_checkable": "no",
+    "plain_english": "Do not clear coastal sage scrub between March 1 and August 15 (bird nesting season) without City approval.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
+    ]
+  },
+  {
+    "id": "ca.san-diego-city.zall.brush-owner-of-vegetation-responsible",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of San Diego"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "For existing structures, brush management is the duty of the owner of the property where the native vegetation grows, even if the structure being protected is on a neighboring property.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2021-03-03",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "San Diego Mun. Code § 142.0412(l)",
+      "url": "https://docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf",
+      "quote": "(l) Brush management for existing structures shall be performed by the owner of the property that contains the native and naturalized vegetation.",
+      "source_id": "ca-san-diego-city-sdmc-142-04"
+    },
+    "photo_checkable": "no",
+    "plain_english": "If your land has native brush within 100 feet of a neighbor's house, you must manage it.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "This differs from state law (PRC 4291(b)), which never requires an owner to clear land they do not control.",
+      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
+    ]
+  }
+]

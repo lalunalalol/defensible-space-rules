@@ -270,6 +270,44 @@
       "chars": 16247,
       "last_amended": null,
       "text_file": "sources/cache/ca-sonoma-county-code-13a.txt"
+    },
+    {
+      "id": "ca-santa-rosa-code-9-32",
+      "citation": "Santa Rosa City Code ch. 9-32, Hazardous Vegetation and Fuels Management (Ord. 2023-016, Ord. 2024-002)",
+      "publisher": "City of Santa Rosa (eCode360, official code host)",
+      "authority": "official-gov",
+      "kind": "local_ordinance",
+      "url": "https://ecode360.com/45177649",
+      "method": "browser",
+      "selector": "#childContent",
+      "start": "§ 9-32.010",
+      "redistribute": false,
+      "note": "Text cached locally, not committed (commercial code host); quotes and hashes are public.",
+      "retrieved_at": "2026-12-10T05:01:59.089Z",
+      "retrieved_from": "https://ecode360.com/45177649",
+      "sha256": "623b9aef372015a860a24ec5eeacf107f5c7a64154ee389a132252d6ba3e994b",
+      "chars": 6911,
+      "last_amended": null,
+      "text_file": "sources/cache/ca-santa-rosa-code-9-32.txt"
+    },
+    {
+      "id": "ca-santa-rosa-code-18-46",
+      "citation": "Santa Rosa City Code ch. 18-46, 2025 California Wildland-Urban Interface Code local amendments (Ord. 2025-018)",
+      "publisher": "City of Santa Rosa (eCode360, official code host)",
+      "authority": "official-gov",
+      "kind": "local_ordinance",
+      "url": "https://ecode360.com/49278378",
+      "method": "browser",
+      "selector": "#childContent",
+      "start": "§ 18-46.010",
+      "redistribute": false,
+      "note": "Text cached locally, not committed (commercial code host); quotes and hashes are public.",
+      "retrieved_at": "2026-12-10T05:02:27.815Z",
+      "retrieved_from": "https://ecode360.com/49278378",
+      "sha256": "ac71c406efa80daad8d88ed163dfbc29ff748d21d0d617a2c64af83f0086a0a9",
+      "chars": 8685,
+      "last_amended": null,
+      "text_file": "sources/cache/ca-santa-rosa-code-18-46.txt"
     }
   ]
 }

@@ -1,0 +1,283 @@
+[
+  {
+    "id": "ca.santa-rosa.zall.defensible-space-per-state-rules",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Inside the WUIFA, defensible space must be maintained per 14 CCR § 1299.03 and PRC § 4291 for all structures and attached decks, and for outbuildings within 100 feet of structures. This applies the state SRA Zone 1/Zone 2 rules to these city parcels.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 9-32.060(D)",
+      "url": "https://ecode360.com/45177649",
+      "quote": "Defensible space shall be maintained in accordance with California Code of Regulation, Title 14, Section 1299.3 and Public Resources Code Section 4291 for all outbuildings within 100 feet of structures and all structures and attached decks within the WUIFA.",
+      "source_id": "ca-santa-rosa-code-9-32"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "In Santa Rosa's wildfire area, follow the state 100-foot defensible space rules (the same Zone 1 and Zone 2 rules CAL FIRE uses).",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "The ordinance cites \"Section 1299.3\"; this is read as 14 CCR § 1299.03. See the ca.state.*-sra rules for the detailed Zone 1 and Zone 2 requirements.",
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+    ]
+  },
+  {
+    "id": "ca.santa-rosa.zall.remove-wildfire-killed-trees",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Trees and vegetation dead or dying from a wildfire (as determined by the Fire Chief) must be removed if within 30 feet of a public right-of-way, a fall hazard to a right-of-way, within 100 feet of a structure, or within 30 feet of a property line; deadline January 1, 2025.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 9-32.060(A)(1)",
+      "url": "https://ecode360.com/45177649",
+      "quote": "Trees and vegetation that are dead or dying as a result of a wildfire as determined by the Fire Chief or designees are required to be removed under the following conditions:",
+      "source_id": "ca-santa-rosa-code-9-32"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Remove fire-killed trees near roads, buildings or property lines.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+    ]
+  },
+  {
+    "id": "ca.santa-rosa.zall.remove-broom-and-bay",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Remove non-native hazardous vegetation (Scotch broom, French broom, bay, or others the Fire Chief names) within 30 feet of a right-of-way or property line, or within 100 feet of a structure; deadline January 1, 2025.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 9-32.060(B)(1)",
+      "url": "https://ecode360.com/45177649",
+      "quote": "Non-native hazardous vegetation for the purposes of this section refers to invasive growth of plant species, limited to Scotch Broom, French Broom and Bay",
+      "source_id": "ca-santa-rosa-code-9-32"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Remove Scotch broom, French broom and bay near roads, property lines and buildings.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+    ]
+  },
+  {
+    "id": "ca.santa-rosa.zall.no-fibrous-or-dyed-mulch-30ft",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "No fibrous/stringy mulch (such as shredded bark) or dyed mulch that promotes fire spread within 30 feet of a structure in the WUIFA; removal deadline July 1, 2025.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": "2025-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 9-32.060(C)(1)",
+      "url": "https://ecode360.com/45177649",
+      "quote": "Mulch is not permitted within 30 feet of a structure within the WUIFA under the following conditions:",
+      "source_id": "ca-santa-rosa-code-9-32"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No stringy shredded-bark (\"gorilla hair\") or dyed mulch within 30 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+    ]
+  },
+  {
+    "id": "ca.santa-rosa.zall.vacant-land-30ft-along-property-line",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Vacant undeveloped land must be maintained within 30 feet along the property line: remove dead plants, grass and weeds; keep trees 10 feet from chimney openings; keep vegetation next to or over structures free of dead limbs, vines and loose bark; limb mature trees up to 10 feet (smaller trees to one third of height, up to 6 feet, never less than 18 inches).",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 9-32.060(D)(1)",
+      "url": "https://ecode360.com/45177649",
+      "quote": "Vacant undeveloped lands shall be maintained within 30 feet along the property line:",
+      "source_id": "ca-santa-rosa-code-9-32"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Empty lots: keep a 30-foot strip along the property line cleared of dead plants and with trees limbed up.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+    ]
+  },
+  {
+    "id": "ca.santa-rosa.z0.attached-fence-noncombustible-5ft",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Fences connected to dwellings or accessory structures must have the attachment and first 5 feet made of noncombustible materials (first 3 feet if the structure has fire sprinklers).",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 18-46.504.11.7",
+      "url": "https://ecode360.com/49278378",
+      "quote": "[A] 504.11.7 Fences. Fences connected to dwellings or accessory structures shall have the attachment and first five feet be constructed of noncombustible materials.",
+      "source_id": "ca-santa-rosa-code-18-46"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "A fence attached to the house must be metal or another noncombustible material for its first 5 feet (3 feet with fire sprinklers).",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Part of the City's Wildland-Urban Interface Code (building code) adopted by Ord. 2025-018 on 2025-11-18; it applies to construction, alteration and repair under that code. Effective date of the local amendments not stated in the code text.",
+      "Scope of the WUI Code here: any Fire Severity Zone or Wildland-Urban Interface Fire Area (SRCC § 18-46.101.2)."
+    ]
+  },
+  {
+    "id": "ca.santa-rosa.zall.vegetation-compliance-before-permit-final",
+    "jurisdiction": {
+      "level": "city",
+      "name": "City of Santa Rosa"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ],
+      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Before building permit final approval, the property must comply with vegetation management requirements (PRC 4291, Gov. Code 51182, or the City's Hazardous Vegetation and Fuels Management Ordinance).",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Santa Rosa City Code § 18-46.106.4",
+      "url": "https://ecode360.com/49278378",
+      "quote": "Prior to building permit final approval, the property shall be in compliance with the vegetation management requirements prescribed in Section 603",
+      "source_id": "ca-santa-rosa-code-18-46"
+    },
+    "photo_checkable": "no",
+    "plain_english": "You cannot get final sign-off on a building permit until your defensible space passes.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Adopted by Ord. 2025-018 on 2025-11-18. Applies at building permit final for construction under the WUI Code."
+    ]
+  }
+]

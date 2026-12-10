@@ -175,7 +175,7 @@
     "plain_english": "No plants, leaves, weeds or bark/wood-chip mulch within 5 feet of the house.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. The Fire Code Official may set a compliance plan allowing more time.",
+      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. A compliance plan may be established (the ordinance does not say by whom) allowing more time.",
       "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
     ]
   },
@@ -220,7 +220,7 @@
     "plain_english": "No firewood, lumber, plastic items, window boxes or trellises within 5 feet of the house.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. The Fire Code Official may set a compliance plan allowing more time.",
+      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. A compliance plan may be established (the ordinance does not say by whom) allowing more time.",
       "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
     ]
   },
@@ -265,7 +265,7 @@
     "plain_english": "Keep the roof and gutters clean and nothing that can burn under decks or stairs.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. The Fire Code Official may set a compliance plan allowing more time.",
+      "Existing structures: applies one year after the ordinance took effect (2026-02-28), i.e. from 2027-02-28. A compliance plan may be established (the ordinance does not say by whom) allowing more time.",
       "State defensible space law (PRC 4291, 14 CCR 1299.03, Gov. Code 51182) also applies: SDMC § 512.0604(c) requires compliance with it."
     ]
   },
@@ -744,7 +744,7 @@
     "effective_to": null,
     "overrides": null,
     "source": {
-      "citation": "San Diego Mun. Code § 512.0604(g)(5)",
+      "citation": "San Diego Mun. Code § 512.0604(g)(5), (7)",
       "url": "https://docs.sandiego.gov/municode/MuniCodeChapter05/Ch05Art12Division06.pdf",
       "quote": "(5) Approximately 50% of the plants over 24 inches (610 mm) in height shall be cut and cleared to a height of 6 inches (125 mm) to achieve the spacing required in Table 604.3.6 (1).",
       "source_id": "ca-san-diego-city-sdmc-512-06"
@@ -778,7 +778,7 @@
     "requirement": "Brush management is required on any public or private premises within 100 feet of a structure that contain native or naturalized vegetation.",
     "legal_force": "local_ordinance",
     "status": "in_effect",
-    "effective_from": "2021-03-03",
+    "effective_from": "2023-05-06",
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -816,7 +816,7 @@
     "requirement": "Brush management Zone One is 35 feet wide (next to the structure, typically pavement and irrigated planting) and Zone Two is 65 feet wide (thinned native vegetation), together not more than 100 feet.",
     "legal_force": "local_ordinance",
     "status": "in_effect",
-    "effective_from": "2021-03-03",
+    "effective_from": "2023-05-06",
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -855,7 +855,7 @@
     "requirement": "In brush management Zone Two, 50 percent of plants over 24 inches tall must be cut and cleared to a height of 6 inches.",
     "legal_force": "local_ordinance",
     "status": "in_effect",
-    "effective_from": "2021-03-03",
+    "effective_from": "2023-05-06",
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -893,7 +893,7 @@
     "requirement": "Brush management is prohibited in coastal sage scrub, maritime succulent scrub and coastal sage-chaparral habitats from March 1 through August 15, unless the City Manager documents it is consistent with the MSCP Subarea Plan.",
     "legal_force": "local_ordinance",
     "status": "in_effect",
-    "effective_from": "2021-03-03",
+    "effective_from": "2023-05-06",
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -903,7 +903,7 @@
       "source_id": "ca-san-diego-city-sdmc-142-04"
     },
     "photo_checkable": "no",
-    "plain_english": "Do not clear coastal sage scrub between March 1 and August 15 (bird nesting season) without City approval.",
+    "plain_english": "Do not clear coastal sage scrub between March 1 and August 15 without City approval.",
     "last_verified": "2026-12-10",
     "caveats": [
       "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
@@ -931,7 +931,7 @@
     "requirement": "For existing structures, brush management is the duty of the owner of the property where the native vegetation grows, even if the structure being protected is on a neighboring property.",
     "legal_force": "local_ordinance",
     "status": "in_effect",
-    "effective_from": "2021-03-03",
+    "effective_from": "2023-05-06",
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -944,8 +944,8 @@
     "plain_english": "If your land has native brush within 100 feet of a neighbor's house, you must manage it.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "This differs from state law (PRC 4291(b)), which never requires an owner to clear land they do not control.",
-      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section."
+      "Brush management (Land Development Code) applies on premises within 100 feet of a structure that contain native or naturalized vegetation, in any base zone, and is separate from the Wildland-Urban Interface Code zones. effective_from is the date of the latest amendment to this section.",
+      "Unlike state law, which ties defensible space to your own building, San Diego makes the owner of the brush manage it even when the building protected is a neighbor's."
     ]
   }
 ]

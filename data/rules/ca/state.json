@@ -31,11 +31,12 @@
       "source_id": "ca-prc-4291"
     },
     "photo_checkable": "partial",
-    "plain_english": "Keep the first 100 feet around your home (up to your property line) cleared and spaced so a wildfire is unlikely to reach the house.",
+    "plain_english": "Keep the first 100 feet around your home (up to your property line) managed and spaced so a wildfire is unlikely to reach the house.",
     "last_verified": "2026-12-10",
     "caveats": [
       "effective_from is the date the current version of the section took effect; the requirement itself is older.",
-      "The detailed Zone 1 and Zone 2 requirements are set by the Board of Forestry regulations (14 CCR § 1299.03 for the SRA); local ordinances may require more."
+      "The detailed Zone 1 and Zone 2 requirements are set by the Board of Forestry regulations (14 CCR § 1299.03 for the SRA); local ordinances may require more.",
+      "Single specimens of trees or other vegetation that are well-pruned and maintained so they do not spread fire are allowed (PRC § 4291(a)(1); Gov. Code § 51182(a)(1))."
     ]
   },
   {
@@ -229,7 +230,7 @@
       "source_id": "ca-prc-4291"
     },
     "photo_checkable": "no",
-    "plain_english": "You only have to clear your own land; you never have to clear a neighbor's land, and you need their written OK to do it.",
+    "plain_english": "You don't have to clear land you have no right to manage, or enter a neighbor's land without consent. State law or a local ordinance can require clearing past your line to reach 100 feet, but only with the neighbor's written consent.",
     "last_verified": "2026-12-10",
     "caveats": [
       "effective_from is the date the current version of the section took effect; the requirement itself is older."
@@ -267,11 +268,12 @@
       "source_id": "ca-gov-51182"
     },
     "photo_checkable": "partial",
-    "plain_english": "Keep the first 100 feet around your home (up to your property line) cleared and spaced so a wildfire is unlikely to reach the house.",
+    "plain_english": "Keep the first 100 feet around your home (up to your property line) managed and spaced so a wildfire is unlikely to reach the house.",
     "last_verified": "2026-12-10",
     "caveats": [
       "effective_from is the date the current version of the section took effect; the requirement itself is older.",
-      "The detailed Zone 1 and Zone 2 requirements are set by the Board of Forestry regulations (14 CCR § 1299.03 for the SRA); local ordinances may require more."
+      "No Board of Forestry Zone 1/Zone 2 regulation for the LRA is in this dataset; check the local ordinance.",
+      "Single specimens of trees or other vegetation that are well-pruned and maintained so they do not spread fire are allowed (PRC § 4291(a)(1); Gov. Code § 51182(a)(1))."
     ]
   },
   {
@@ -465,7 +467,7 @@
       "source_id": "ca-gov-51182"
     },
     "photo_checkable": "no",
-    "plain_english": "You only have to clear your own land; you never have to clear a neighbor's land, and you need their written OK to do it.",
+    "plain_english": "You don't have to clear land you have no right to manage, or enter a neighbor's land without consent. State law or a local ordinance can require clearing past your line to reach 100 feet, but only with the neighbor's written consent.",
     "last_verified": "2026-12-10",
     "caveats": [
       "effective_from is the date the current version of the section took effect; the requirement itself is older."
@@ -495,7 +497,7 @@
     "requirement": "When selling a home in a high or very high fire hazard severity zone, the seller must give the buyer documentation that the property complies with PRC § 4291 or the local vegetation management ordinance (or, where none is available, the seller and buyer sign an agreement that the buyer will obtain it).",
     "legal_force": "statute",
     "status": "in_effect",
-    "effective_from": "2021-01-01",
+    "effective_from": "2021-07-01",
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -508,7 +510,7 @@
     "plain_english": "If you sell a home in a high or very high fire hazard zone, you must give the buyer proof of a defensible space inspection, or the buyer must agree to get one after closing.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Applies on and after July 1, 2021. Where no local ordinance or inspection program exists, the buyer may get the documentation within one year of closing (subdivision (b))."
+      "Applies on and after July 1, 2021. If the seller has not obtained documentation, seller and buyer must sign a written agreement for the buyer to obtain it. Where there is no local ordinance but an agency inspection program exists, the buyer must get the documentation within one year of closing (Civ. Code § 1102.19(b))."
     ]
   },
   {
@@ -533,7 +535,7 @@
     "requirement": "In Zone 1 (within 30 feet of the building), remove all dead or dying grass, plants, shrubs, trees, branches, leaves, weeds and pine needles, including on the roof and in rain gutters.",
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -546,7 +548,8 @@
     "plain_english": "Within 30 feet of the house, remove everything dead: grass, plants, leaves, needles and branches, including on the roof and in gutters.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -578,7 +581,7 @@
     },
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -591,7 +594,8 @@
     "plain_english": "Cut dead branches over the roof or near windows and walls, and keep every branch 10 feet from the chimney.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -616,7 +620,7 @@
     "requirement": "Move exposed firewood piles out of Zone 1 unless they are completely covered in a fire-resistant material.",
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -629,7 +633,8 @@
     "plain_english": "Keep firewood more than 30 feet from the house, unless it is fully covered with a fire-resistant cover.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -654,7 +659,7 @@
     "requirement": "Remove flammable vegetation and items that could catch fire next to or under combustible decks, balconies and stairs.",
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -667,7 +672,8 @@
     "plain_english": "Clear plants and anything that can burn from under and around wooden decks, balconies and stairs.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -692,7 +698,7 @@
     "requirement": "In Zone 2 (30 to 100 feet), create horizontal and vertical spacing among shrubs and trees using the Fuel Separation method, the Continuous Tree Canopy method, or both.",
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -705,7 +711,8 @@
     "plain_english": "From 30 to 100 feet, thin shrubs and trees so there are gaps between them and between the ground plants and the tree branches.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -737,7 +744,7 @@
     },
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-10-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -750,7 +757,8 @@
     "plain_english": "From 30 to 100 feet, remove dead wood; fallen leaves and needles can stay only up to 3 inches deep.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -782,7 +790,7 @@
     },
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -795,7 +803,8 @@
     "plain_english": "From 30 to 100 feet, mow dry grass and weeds to 4 inches or shorter.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -827,7 +836,7 @@
     },
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -840,7 +849,8 @@
     "plain_english": "Woodpiles farther out need a 10-foot ring of bare dirt around them.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -872,7 +882,7 @@
     },
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -885,7 +895,8 @@
     "plain_english": "Sheds and propane tanks need 10 feet of bare dirt around them, and no flammable plants for 10 feet beyond that.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -910,7 +921,7 @@
     "requirement": "Protect water quality: do not clear vegetation to bare mineral soil and avoid heavy equipment in and around streams and seasonal drainages; keep soil disturbance to a minimum on steep slopes.",
     "legal_force": "regulation",
     "status": "in_effect",
-    "effective_from": "2013-07-01",
+    "effective_from": null,
     "effective_to": null,
     "overrides": null,
     "source": {
@@ -923,7 +934,8 @@
     "plain_english": "Near creeks and on steep slopes, do not strip the ground bare or use heavy machinery.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then.",
+      "The section has been in effect since 2013 or earlier; the exact operative date of the current text was not captured from the source."
     ]
   },
   {
@@ -948,7 +960,7 @@
       "from": 0,
       "to": 5
     },
-    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency), except as the other Zone 0 rules allow (limited plants, pots, existing trees), whenever flammable vegetative conditions exist.",
     "legal_force": "emergency_regulation",
     "status": "adopted_not_effective",
     "effective_from": null,
@@ -961,12 +973,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "yes",
-    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "plain_english": "No mulch, dead leaves, firewood, or wood or plastic items within 5 feet of the house; only the limited plants, pots and trees the Zone 0 rules allow.",
     "last_verified": "2026-12-10",
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -997,7 +1009,7 @@
       "from": 0,
       "to": 5
     },
-    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency), except as the other Zone 0 rules allow (limited plants, pots, existing trees), whenever flammable vegetative conditions exist.",
     "legal_force": "emergency_regulation",
     "status": "adopted_not_effective",
     "effective_from": null,
@@ -1010,12 +1022,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "yes",
-    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "plain_english": "No mulch, dead leaves, firewood, or wood or plastic items within 5 feet of the house; only the limited plants, pots and trees the Zone 0 rules allow.",
     "last_verified": "2026-12-10",
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1046,7 +1058,7 @@
       "from": 0,
       "to": 5
     },
-    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency), except as the other Zone 0 rules allow (limited plants, pots, existing trees), whenever flammable vegetative conditions exist.",
     "legal_force": "emergency_regulation",
     "status": "adopted_not_effective",
     "effective_from": null,
@@ -1059,12 +1071,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "yes",
-    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "plain_english": "No mulch, dead leaves, firewood, or wood or plastic items within 5 feet of the house; only the limited plants, pots and trees the Zone 0 rules allow.",
     "last_verified": "2026-12-10",
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1095,7 +1107,7 @@
       "from": 0,
       "to": 5
     },
-    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency), except as the other Zone 0 rules allow (limited plants, pots, existing trees), whenever flammable vegetative conditions exist.",
     "legal_force": "emergency_regulation",
     "status": "adopted_not_effective",
     "effective_from": null,
@@ -1108,12 +1120,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "yes",
-    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "plain_english": "No mulch, dead leaves, firewood, or wood or plastic items within 5 feet of the house; only the limited plants, pots and trees the Zone 0 rules allow.",
     "last_verified": "2026-12-10",
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1164,9 +1176,10 @@
       "New buildings: applies from the effective date.",
       "Existing buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
-      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h)).",
+      "PRC § 4291(g)(2) says the ember-resistant zone takes effect for existing structures three years after new structures; the regulation applies this provision to existing buildings from the effective date. The roof and chimney rules in PRC § 4291(a) already apply today."
     ],
     "status_evidence": {
       "source_id": "ca-oal-zone0-2026-action",
@@ -1215,9 +1228,10 @@
       "New buildings: applies from the effective date.",
       "Existing buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
-      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county.",
+      "PRC § 4291(g)(2) says the ember-resistant zone takes effect for existing structures three years after new structures; the regulation applies this provision to existing buildings from the effective date. The roof and chimney rules in PRC § 4291(a) already apply today."
     ],
     "status_evidence": {
       "source_id": "ca-oal-zone0-2026-action",
@@ -1264,7 +1278,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1313,7 +1327,7 @@
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1362,7 +1376,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1411,7 +1425,7 @@
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1460,7 +1474,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1509,7 +1523,7 @@
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1558,7 +1572,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1607,7 +1621,7 @@
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1656,7 +1670,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1705,7 +1719,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -1756,9 +1770,10 @@
       "New buildings: applies from the effective date.",
       "Existing buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
-      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h)).",
+      "PRC § 4291(g)(2) says the ember-resistant zone takes effect for existing structures three years after new structures; the regulation applies this provision to existing buildings from the effective date. The roof and chimney rules in PRC § 4291(a) already apply today."
     ],
     "status_evidence": {
       "source_id": "ca-oal-zone0-2026-action",
@@ -1807,9 +1822,10 @@
       "New buildings: applies from the effective date.",
       "Existing buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
-      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county.",
+      "PRC § 4291(g)(2) says the ember-resistant zone takes effect for existing structures three years after new structures; the regulation applies this provision to existing buildings from the effective date. The roof and chimney rules in PRC § 4291(a) already apply today."
     ],
     "status_evidence": {
       "source_id": "ca-oal-zone0-2026-action",
@@ -1856,7 +1872,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1905,7 +1921,7 @@
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -1954,7 +1970,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2003,7 +2019,7 @@
     "caveats": [
       "Existing buildings: applies three years after the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2059,7 +2075,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2113,9 +2129,9 @@
     "plain_english": "Keep at least the first foot next to the walls (out to the edge of the eaves, up to 5 feet) completely bare of plants and anything that burns.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by the CAL FIRE Director that cannot be less than 3 years.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2171,7 +2187,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2225,9 +2241,9 @@
     "plain_english": "Keep at least the first foot next to the walls (out to the edge of the eaves, up to 5 feet) completely bare of plants and anything that burns.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by local ordinance with a written finding by the local fire agency.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2283,7 +2299,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2337,9 +2353,9 @@
     "plain_english": "Keep 5 feet around an attached deck, stairs or pergola bare of plants and anything that burns.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by the CAL FIRE Director that cannot be less than 3 years.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2395,7 +2411,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2449,9 +2465,9 @@
     "plain_english": "Keep 5 feet around an attached deck, stairs or pergola bare of plants and anything that burns.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by local ordinance with a written finding by the local fire agency.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2507,7 +2523,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2561,9 +2577,9 @@
     "plain_english": "Keep 2 feet around every window, door and vent bare of plants and anything that burns.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by the CAL FIRE Director that cannot be less than 3 years.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2619,7 +2635,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2673,9 +2689,9 @@
     "plain_english": "Keep 2 feet around every window, door and vent bare of plants and anything that burns.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by local ordinance with a written finding by the local fire agency.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2719,12 +2735,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "plain_english": "Within 5 feet only limited plants: well-watered low plants or clumps of at most 1 square foot under 18 inches tall and 2 feet apart, pots up to 5 gallons not made of plastic or wood, and existing trees that meet the tree rules.",
     "last_verified": "2026-12-10",
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2768,12 +2784,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "plain_english": "Within 5 feet only limited plants: well-watered low plants or clumps of at most 1 square foot under 18 inches tall and 2 feet apart, pots up to 5 gallons not made of plastic or wood, and existing trees that meet the tree rules.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by the CAL FIRE Director that cannot be less than 3 years.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2817,12 +2833,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "plain_english": "Within 5 feet only limited plants: well-watered low plants or clumps of at most 1 square foot under 18 inches tall and 2 feet apart, pots up to 5 gallons not made of plastic or wood, and existing trees that meet the tree rules.",
     "last_verified": "2026-12-10",
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2866,12 +2882,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "plain_english": "Within 5 feet only limited plants: well-watered low plants or clumps of at most 1 square foot under 18 inches tall and 2 feet apart, pots up to 5 gallons not made of plastic or wood, and existing trees that meet the tree rules.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by local ordinance with a written finding by the local fire agency.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -2915,12 +2931,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "plain_english": "A fence or gate may be attached to the house only if it is fully noncombustible; any fence touching or within 1 foot of the house needs its first 5 feet noncombustible.",
     "last_verified": "2026-12-10",
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -2964,12 +2980,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "plain_english": "A fence or gate may be attached to the house only if it is fully noncombustible; any fence touching or within 1 foot of the house needs its first 5 feet noncombustible.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by the CAL FIRE Director that cannot be less than 3 years.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -3013,12 +3029,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "plain_english": "A fence or gate may be attached to the house only if it is fully noncombustible; any fence touching or within 1 foot of the house needs its first 5 feet noncombustible.",
     "last_verified": "2026-12-10",
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -3062,12 +3078,12 @@
       "source_id": "ca-ccr-14-zone0-2026-adopted"
     },
     "photo_checkable": "partial",
-    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "plain_english": "A fence or gate may be attached to the house only if it is fully noncombustible; any fence touching or within 1 foot of the house needs its first 5 feet noncombustible.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by local ordinance with a written finding by the local fire agency.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -3118,9 +3134,10 @@
       "New buildings: applies from the effective date.",
       "Existing buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
-      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h)).",
+      "PRC § 4291(g)(2) says the ember-resistant zone takes effect for existing structures three years after new structures; the regulation applies this provision to existing buildings from the effective date. The roof and chimney rules in PRC § 4291(a) already apply today."
     ],
     "status_evidence": {
       "source_id": "ca-oal-zone0-2026-action",
@@ -3169,9 +3186,10 @@
       "New buildings: applies from the effective date.",
       "Existing buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
-      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county.",
+      "PRC § 4291(g)(2) says the ember-resistant zone takes effect for existing structures three years after new structures; the regulation applies this provision to existing buildings from the effective date. The roof and chimney rules in PRC § 4291(a) already apply today."
     ],
     "status_evidence": {
       "source_id": "ca-oal-zone0-2026-action",
@@ -3218,7 +3236,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -3265,9 +3283,9 @@
     "plain_english": "No wooden or plastic sheds within 5 feet of the house.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by the CAL FIRE Director that cannot be less than 3 years.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
     ],
@@ -3316,7 +3334,7 @@
     "caveats": [
       "New buildings: applies from the effective date.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],
@@ -3363,9 +3381,9 @@
     "plain_english": "No wooden or plastic sheds within 5 feet of the house.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Existing buildings: applies 3 years or 5 years after the effective date (the regulation gives both dates), on a timeline set by local ordinance with a written finding by the local fire agency.",
       "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
-      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "Adopted as emergency regulations under Gov. Code § 51182.4. Under § 51182.4(d) they stay in effect until the Board of Forestry revises them; the usual 180-day lapse of emergency regulations does not apply.",
       "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
       "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
     ],

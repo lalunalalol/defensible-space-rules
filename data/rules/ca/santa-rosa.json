@@ -36,7 +36,8 @@
     "last_verified": "2026-12-10",
     "caveats": [
       "The ordinance cites \"Section 1299.3\"; this is read as 14 CCR § 1299.03. See the ca.state.*-sra rules for the detailed Zone 1 and Zone 2 requirements.",
-      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27).",
+      "The ordinance incorporates 14 CCR § 1299.03 as a whole. If the 2026 Zone 0 amendments to § 1299.03 take effect, the incorporated section may include Zone 0 too."
     ]
   },
   {
@@ -52,7 +53,7 @@
       "hazard_zone": [
         "any"
       ],
-      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+      "notes": "Inside the Wildland Urban Interface Fire Area and other areas affected by wildfires (SRCC § 9-32.020)."
     },
     "zone": "all",
     "distance_ft": {
@@ -176,7 +177,7 @@
       "from": 0,
       "to": 30
     },
-    "requirement": "Vacant undeveloped land must be maintained within 30 feet along the property line: remove dead plants, grass and weeds; keep trees 10 feet from chimney openings; keep vegetation next to or over structures free of dead limbs, vines and loose bark; limb mature trees up to 10 feet (smaller trees to one third of height, up to 6 feet, never less than 18 inches).",
+    "requirement": "Vacant undeveloped land must be maintained within 30 feet along the property line: remove dead plants, grass and weeds; keep trees 10 feet from chimney openings; keep vegetation next to or over structures free of dead limbs, vines and loose bark. Recommended: limb mature trees up to 10 feet (smaller trees to one third of height, up to 6 feet, never less than 18 inches).",
     "legal_force": "local_ordinance",
     "status": "in_effect",
     "effective_from": null,
@@ -189,10 +190,11 @@
       "source_id": "ca-santa-rosa-code-9-32"
     },
     "photo_checkable": "partial",
-    "plain_english": "Empty lots: keep a 30-foot strip along the property line cleared of dead plants and with trees limbed up.",
+    "plain_english": "Empty lots: keep a 30-foot strip along the property line clear of dead plants; limbing trees up is recommended.",
     "last_verified": "2026-12-10",
     "caveats": [
-      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27)."
+      "Chapter 9-32 adopted by Ord. 2023-016 (2023-12-12), amended by Ord. 2024-002 (2024-02-27).",
+      "The tree-limbing height is a recommendation (\"should\"); the other items are required."
     ]
   },
   {
@@ -209,9 +211,10 @@
         "any"
       ],
       "structures": [
-        "new"
+        "new",
+        "existing"
       ],
-      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+      "notes": "Santa Rosa Wildland-Urban Interface Code (City Code ch. 18-46): applies in any Fire Hazard Severity Zone or Wildland-Urban Interface Area shown on the City map dated 2026-03-19 (Ord. 2026-007)."
     },
     "zone": "0",
     "distance_ft": {
@@ -235,7 +238,8 @@
     "last_verified": "2026-12-10",
     "caveats": [
       "Part of the City's Wildland-Urban Interface Code (building code) adopted by Ord. 2025-018 on 2025-11-18; it applies to construction, alteration and repair under that code. Effective date of the local amendments not stated in the code text.",
-      "Scope of the WUI Code here: any Fire Severity Zone or Wildland-Urban Interface Fire Area (SRCC § 18-46.101.2)."
+      "Scope of the WUI Code here: any Fire Severity Zone or Wildland-Urban Interface Fire Area (SRCC § 18-46.101.2).",
+      "Applies when a building or fence is built, altered or repaired; it does not by itself require changing an existing fence."
     ]
   },
   {
@@ -254,7 +258,7 @@
       "structures": [
         "new"
       ],
-      "notes": "Only inside the City's Wildland-Urban Interface Fire Area (WUIFA): the area on the City map dated January 28, 2009, which includes the state-recommended Very High Fire Hazard Severity Zones (SRCC § 9-32.030(C))."
+      "notes": "Santa Rosa Wildland-Urban Interface Code (City Code ch. 18-46): applies in any Fire Hazard Severity Zone or Wildland-Urban Interface Area shown on the City map dated 2026-03-19 (Ord. 2026-007)."
     },
     "zone": "all",
     "distance_ft": {

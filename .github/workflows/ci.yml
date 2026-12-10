@@ -13,4 +13,15 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm test
+      - name: Validate rules and findings
+        run: npm run validate
+      - name: Check every quote against its source (cache-only sources are skipped with a warning)
+        run: npm run check-quotes
+      - name: Build dist/
+        run: npm run build
+      - name: Tests (validator, quotes, MCP server)
+        run: npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/

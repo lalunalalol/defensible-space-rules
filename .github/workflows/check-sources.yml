@@ -22,8 +22,9 @@ jobs:
         id: check
         run: |
           set +e
-          npx tsx scripts/fetch-sources.ts --check | tee check.log
+          npx tsx scripts/fetch-sources.ts --check 2>&1 | tee check.log
           echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+          npx tsx scripts/stale.ts >> check.log
       - name: Open an issue if a source changed or could not be fetched
         if: steps.check.outputs.code != '0'
         env:

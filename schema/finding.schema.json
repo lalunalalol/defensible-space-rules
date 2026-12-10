@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/lalunalalol/defensible-space-rules/schema/finding.schema.json",
+  "title": "Defensible-space finding",
+  "description": "Something an inspector or a photo can show (a finding), linked to the rules it relates to.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "aliases", "title", "what_to_look_for", "how_to_fix", "rule_ids"],
+  "properties": {
+    "code": { "type": "string", "pattern": "^[a-z0-9_]+$", "description": "Permanent finding code" },
+    "aliases": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_]+$" }, "description": "Other codes that mean the same (e.g. older app codes)" },
+    "title": { "type": "string", "minLength": 5 },
+    "what_to_look_for": { "type": "string", "minLength": 5 },
+    "how_to_fix": { "type": "string", "minLength": 5 },
+    "rule_ids": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+    "notes": { "type": "string" }
+  }
+}

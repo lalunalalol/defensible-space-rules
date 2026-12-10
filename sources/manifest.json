@@ -160,6 +160,25 @@
       "chars": 3319,
       "last_amended": null,
       "text_file": "sources/cache/ca-ccr-14-1299.03.txt"
+    },
+    {
+      "id": "ca-bof-general-guidelines-2006",
+      "citation": "State Board of Forestry and Fire Protection, General Guidelines for Creating Defensible Space (adopted February 8, 2006)",
+      "publisher": "State Board of Forestry and Fire Protection",
+      "authority": "official-gov",
+      "kind": "guideline",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "method": "pdf",
+      "extractor": "pdftotext",
+      "start": "General Guidelines for Creating Defensible Space",
+      "note": "Referenced in 14 CCR § 1299.03(b)(1) as further guidance on the Fuel Separation and Continuous Tree Canopy methods.",
+      "retrieved_at": "2026-12-10T04:50:03.219Z",
+      "retrieved_from": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "sha256": "fa6c65573b370d95e309f5a5e51e0c2da174b19f9c4c40b7b5b99285ce19ef02",
+      "file_sha256": "9daa88f1653475c197116b88f36a8fb460e006014a1e10b47e6ae3ad065869e8",
+      "chars": 15676,
+      "last_amended": null,
+      "text_file": "sources/text/ca-bof-general-guidelines-2006.txt"
     }
   ]
 }

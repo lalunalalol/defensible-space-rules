@@ -3373,5 +3373,209 @@
       "source_id": "ca-oal-zone0-2026-action",
       "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
     }
+  },
+  {
+    "id": "ca.state.z2.shrub-spacing-guideline-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Space shrubs apart (edge to edge) by at least 2 times their height on slopes of 0-20%, 4 times on 20-40%, and 6 times on slopes over 40%.",
+    "legal_force": "official_guideline",
+    "status": "in_effect",
+    "effective_from": "2006-05-08",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Board of Forestry, General Guidelines for Creating Defensible Space (2006), Plant Spacing Guidelines",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "quote": "Minimum horizontal space between edges of shrub Slope Spacing 0% to 20 % 2 times the height of the shrub 20% to 40% 4 times the height of the shrub Greater than 40% 6 times the height of the shrub",
+      "source_id": "ca-bof-general-guidelines-2006"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Leave gaps between shrubs at least twice as wide as the shrubs are tall on flat ground, and wider on slopes.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Guidance, not a stand-alone legal requirement: 14 CCR § 1299.03(b)(1) points to these guidelines for how to meet the Zone 2 spacing requirement. Inspectors use them as the rule of thumb."
+    ]
+  },
+  {
+    "id": "ca.state.z2.tree-spacing-guideline-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Space tree canopies apart (edge to edge) by at least 10 feet on slopes of 0-20%, 20 feet on 20-40%, and 30 feet on slopes over 40%.",
+    "legal_force": "official_guideline",
+    "status": "in_effect",
+    "effective_from": "2006-05-08",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Board of Forestry, General Guidelines for Creating Defensible Space (2006), Plant Spacing Guidelines",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "quote": "Minimum horizontal space from edge of one tree canopy to the edge of the next Slope Spacing 0% to 20 % 10 feet 20% to 40% 20 feet Greater than 40% 30 feet",
+      "source_id": "ca-bof-general-guidelines-2006"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep at least 10 feet between tree crowns on flat ground, and more on slopes.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Guidance, not a stand-alone legal requirement: 14 CCR § 1299.03(b)(1) points to these guidelines for how to meet the Zone 2 spacing requirement. Inspectors use them as the rule of thumb."
+    ]
+  },
+  {
+    "id": "ca.state.z2.shrub-under-tree-vertical-space-guideline-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Keep vertical space between the top of a shrub and the lowest tree branches of at least 3 times the shrub height.",
+    "legal_force": "official_guideline",
+    "status": "in_effect",
+    "effective_from": "2006-05-08",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Board of Forestry, General Guidelines for Creating Defensible Space (2006), Plant Spacing Guidelines",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "quote": "Minimum vertical space between top of shrub and bottom of lower tree branches: 3 times the height of the shrub",
+      "source_id": "ca-bof-general-guidelines-2006"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "If a shrub is under a tree, the lowest branches should be at least three times the shrub's height above it.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Guidance, not a stand-alone legal requirement: 14 CCR § 1299.03(b)(1) points to these guidelines for how to meet the Zone 2 spacing requirement. Inspectors use them as the rule of thumb."
+    ]
+  },
+  {
+    "id": "ca.state.z2.prune-lower-limbs-guideline-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Where a continuous tree canopy is kept, prune lower tree limbs to at least 6 feet and up to 15 feet above ground (or the lower third of branches on small trees); higher-hazard properties need the upper end of the range.",
+    "measure": {
+      "subject": "tree_lower_limbs",
+      "attribute": "height_above_ground",
+      "operator": ">=",
+      "value": 6,
+      "unit": "ft"
+    },
+    "legal_force": "official_guideline",
+    "status": "in_effect",
+    "effective_from": "2006-05-08",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Board of Forestry, General Guidelines for Creating Defensible Space (2006), 4b. Continuous Tree Canopy",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "quote": "Remove lower limbs of trees (“prune”) to at least 6 feet up to 15 feet (or the lower 1/3 branches for small trees).",
+      "source_id": "ca-bof-general-guidelines-2006"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Trim the lowest tree branches up to at least 6 feet off the ground (higher on steep or high-risk land).",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Guidance, not a stand-alone legal requirement: 14 CCR § 1299.03(b)(1) points to these guidelines for how to meet the Zone 2 spacing requirement. Inspectors use them as the rule of thumb."
+    ]
+  },
+  {
+    "id": "ca.state.z2.grass-height-guideline-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Grass generally should not exceed 4 inches in height; grass and forbs under 18 inches may be kept where isolated from other fuels or needed to prevent erosion.",
+    "measure": {
+      "subject": "grass",
+      "attribute": "height",
+      "operator": "<=",
+      "value": 4,
+      "unit": "in"
+    },
+    "legal_force": "official_guideline",
+    "status": "in_effect",
+    "effective_from": "2006-05-08",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Board of Forestry, General Guidelines for Creating Defensible Space (2006), 4a. Fuel Separation",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/projects-and-programs/defensible-space-zones-0-1-2/defensible-space-guidance-document_ada.pdf",
+      "quote": "Grass generally should not exceed 4 inches in height. However, homeowners may keep grass and other forbs less than 18 inches in height above the ground when these grasses are isolated from other fuels or where necessary to stabilize the soil and prevent erosion.",
+      "source_id": "ca-bof-general-guidelines-2006"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep grass mowed to 4 inches or less; taller patches are OK only if isolated or holding a slope.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Guidance, not a stand-alone legal requirement: 14 CCR § 1299.03(b)(1) points to these guidelines for how to meet the Zone 2 spacing requirement. Inspectors use them as the rule of thumb."
+    ]
   }
 ]

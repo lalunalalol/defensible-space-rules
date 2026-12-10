@@ -19,6 +19,7 @@ const schema = JSON.parse(readFileSync(join(ROOT, "schema/rule.schema.json"), "u
 const ajv = new Ajv2020({ allErrors: true, strict: true, allowUnionTypes: true });
 addFormats(ajv);
 const checkRule = ajv.compile(schema);
+const checkFinding = ajv.compile(JSON.parse(readFileSync(join(ROOT, "schema/finding.schema.json"), "utf8")));
 
 function jsonFiles(path: string): string[] {
   if (statSync(path).isFile()) return path.endsWith(".json") ? [path] : [];
@@ -75,9 +76,32 @@ export function validate(paths: string[]): string[] {
   return errors;
 }
 
+// Findings: schema, unique codes and aliases, and every rule_id must exist in the rule files.
+export function validateFindings(findingsPath: string, rulePaths: string[]): string[] {
+  const errors: string[] = [];
+  const ids = new Set(
+    rulePaths.flatMap(jsonFiles).flatMap((f) => (JSON.parse(readFileSync(f, "utf8")) as Rule[]).map((r) => r.id)),
+  );
+  const findings = JSON.parse(readFileSync(findingsPath, "utf8")) as { code: string; aliases: string[]; rule_ids: string[] }[];
+  const codes = new Set<string>();
+  findings.forEach((f, i) => {
+    if (!checkFinding(f)) {
+      for (const err of checkFinding.errors ?? []) errors.push(`${findingsPath}[${i}]${err.instancePath}: ${err.message}`);
+      return;
+    }
+    for (const c of [f.code, ...f.aliases]) {
+      if (codes.has(c)) errors.push(`${findingsPath}: duplicate finding code ${c}`);
+      codes.add(c);
+    }
+    for (const id of f.rule_ids) if (!ids.has(id)) errors.push(`${findingsPath}: ${f.code} points to unknown rule ${id}`);
+  });
+  return errors;
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const targets = process.argv.slice(2);
   const errors = validate(targets.length ? targets : [join(ROOT, "data/rules")]);
+  if (!targets.length) errors.push(...validateFindings(join(ROOT, "data/findings.json"), [join(ROOT, "data/rules")]));
   if (errors.length) {
     console.error(errors.join("\n"));
     console.error(`\n${errors.length} problem(s)`);

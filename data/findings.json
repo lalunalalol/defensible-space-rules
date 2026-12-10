@@ -1,0 +1,191 @@
+[
+  {
+    "code": "combustible_material_zone0",
+    "aliases": [],
+    "title": "Combustible material within 5 feet of the building",
+    "what_to_look_for": "Mulch, dead leaves, firewood, wood or plastic furniture, planters or stored items within 5 feet of the walls.",
+    "how_to_fix": "Move everything that can burn at least 5 feet from the walls; replace bark or wood-chip mulch with gravel, pavers or bare soil.",
+    "rule_ids": [
+      "ca.state.z0.no-combustible-material-sra-new",
+      "ca.state.z0.no-combustible-material-sra-existing",
+      "ca.state.z0.no-combustible-material-lra-new",
+      "ca.state.z0.no-combustible-material-lra-existing",
+      "ca.state.z0.no-firewood-sra-new",
+      "ca.state.z0.no-firewood-sra-existing",
+      "ca.state.z0.no-firewood-lra-new",
+      "ca.state.z0.no-firewood-lra-existing",
+      "ca.state.z0.wall-buffer-1ft-sra-new",
+      "ca.state.z0.wall-buffer-1ft-sra-existing",
+      "ca.state.z0.wall-buffer-1ft-lra-new",
+      "ca.state.z0.wall-buffer-1ft-lra-existing",
+      "ca.state.z1.firewood-outside-zone1-sra",
+      "ca.state.z1.remove-dead-vegetation-sra"
+    ],
+    "notes": "Zone 0 rules are adopted but not yet in effect (see each rule's status and caveats). Until then, the rules in effect are the Zone 1 rules (dead vegetation, firewood out of Zone 1). Grills, patio heaters and furniture are not named in the law; they count only as \"Combustible Material\" under the pending Zone 0 rule."
+  },
+  {
+    "code": "dead_vegetation",
+    "aliases": [
+      "dead_vegetation_zone1"
+    ],
+    "title": "Dead or dying vegetation near the building",
+    "what_to_look_for": "Brown or dead plants, dry grass, piles of leaves or needles, dead branches on the ground or in shrubs.",
+    "how_to_fix": "Remove all dead plants, leaves, needles and branches within 30 feet; from 30 to 100 feet remove dead wood and keep leaf litter under 3 inches deep.",
+    "rule_ids": [
+      "ca.state.z1.remove-dead-vegetation-sra",
+      "ca.state.z2.dead-fuels-and-litter-depth-sra",
+      "ca.state.zall.no-dead-wood-near-building-sra",
+      "ca.state.zall.no-dead-wood-near-building-lra"
+    ]
+  },
+  {
+    "code": "ladder_fuel",
+    "aliases": [
+      "tree_limbing"
+    ],
+    "title": "Ladder fuels: low branches or shrubs under trees",
+    "what_to_look_for": "Shrubs under trees or tree branches close to the ground that would let fire climb into the canopy.",
+    "how_to_fix": "Prune lower tree limbs to at least 6 feet (up to 15 feet on steep or high-hazard land); keep the gap between a shrub top and the lowest branches at least 3 times the shrub height.",
+    "rule_ids": [
+      "ca.state.z2.prune-lower-limbs-guideline-sra",
+      "ca.state.z2.shrub-under-tree-vertical-space-guideline-sra",
+      "ca.state.z2.fuel-spacing-sra",
+      "ca.state.z0.tree-branch-clearances-sra-new",
+      "ca.state.z0.tree-branch-clearances-sra-existing",
+      "ca.state.z0.tree-branch-clearances-lra-new",
+      "ca.state.z0.tree-branch-clearances-lra-existing"
+    ],
+    "notes": "The 6-foot and 3x numbers come from the Board's General Guidelines (official guidance), not from a statute. The Zone 0 tree rule (pending) uses 6 feet or one third of tree height, whichever is smaller."
+  },
+  {
+    "code": "shrub_spacing",
+    "aliases": [
+      "unmaintained_shrubs_zone1",
+      "shrub_spacing_zone2"
+    ],
+    "title": "Shrubs too close together",
+    "what_to_look_for": "Shrubs touching each other or forming a continuous mass.",
+    "how_to_fix": "Thin shrubs so the gap between them is at least 2 times their height on flat ground (4x on 20-40% slopes, 6x over 40%). Groups less than 10 feet wide can be treated as one plant.",
+    "rule_ids": [
+      "ca.state.z2.fuel-spacing-sra",
+      "ca.state.z2.shrub-spacing-guideline-sra"
+    ],
+    "notes": "Some checklists use \"3x height within 30 ft\" and \"clusters over 4 ft, 30 ft apart\". Neither number appears in the law or the Board guidelines; see docs/no-legal-basis.md."
+  },
+  {
+    "code": "tree_spacing",
+    "aliases": [],
+    "title": "Tree crowns too close together",
+    "what_to_look_for": "Tree canopies touching or overlapping in the 30-100 foot area.",
+    "how_to_fix": "Keep at least 10 feet between tree crowns on slopes up to 20% (20 feet on 20-40%, 30 feet over 40%), or use the continuous-canopy method (clear surface fuels and prune lower limbs).",
+    "rule_ids": [
+      "ca.state.z2.fuel-spacing-sra",
+      "ca.state.z2.tree-spacing-guideline-sra"
+    ]
+  },
+  {
+    "code": "grass_height",
+    "aliases": [
+      "grass_height_zone1",
+      "tall_grass_zone1"
+    ],
+    "title": "Grass or weeds too tall",
+    "what_to_look_for": "Annual grass or weeds taller than about 4 inches, or dry/brown grass.",
+    "how_to_fix": "Mow annual grass and weeds to 4 inches or less and remove the clippings; remove dead grass within 30 feet.",
+    "rule_ids": [
+      "ca.state.z2.grass-height-4in-sra",
+      "ca.state.z2.grass-height-guideline-sra",
+      "ca.state.z1.remove-dead-vegetation-sra"
+    ],
+    "notes": "The 4-inch limit in the regulation is a Zone 2 (30-100 ft) rule. Within 30 feet the rule is to remove dead or dying grass; the guidelines say grass \"generally should not exceed 4 inches\"."
+  },
+  {
+    "code": "roof_gutter_debris",
+    "aliases": [
+      "debris_gutters"
+    ],
+    "title": "Leaves or needles on the roof or in gutters",
+    "what_to_look_for": "Leaves, pine needles or other plant debris on the roof or in rain gutters.",
+    "how_to_fix": "Clean the roof and gutters and keep them clean through fire season.",
+    "rule_ids": [
+      "ca.state.zall.roof-clear-of-debris-sra",
+      "ca.state.zall.roof-clear-of-debris-lra",
+      "ca.state.z1.remove-dead-vegetation-sra",
+      "ca.state.z0.roof-and-gutters-clear-sra",
+      "ca.state.z0.roof-and-gutters-clear-lra"
+    ]
+  },
+  {
+    "code": "tree_branches_chimney",
+    "aliases": [],
+    "title": "Tree branches near a chimney or stovepipe",
+    "what_to_look_for": "Any branch within 10 feet of a chimney or stovepipe outlet.",
+    "how_to_fix": "Cut back branches so none are within 10 feet of the chimney or stovepipe opening.",
+    "rule_ids": [
+      "ca.state.zall.chimney-tree-clearance-sra",
+      "ca.state.zall.chimney-tree-clearance-lra",
+      "ca.state.z1.dead-branches-and-chimney-sra",
+      "ca.state.z0.tree-dead-branches-and-chimney-sra",
+      "ca.state.z0.tree-dead-branches-and-chimney-lra"
+    ]
+  },
+  {
+    "code": "combustible_fencing",
+    "aliases": [],
+    "title": "Wooden fence or gate attached to the building",
+    "what_to_look_for": "A wood or vinyl fence or gate that touches or attaches to the house, or a new combustible fence within 5 feet.",
+    "how_to_fix": "Replace the first 5 feet of fence next to the house with metal or another noncombustible material.",
+    "rule_ids": [
+      "ca.state.z0.attached-fences-noncombustible-sra-new",
+      "ca.state.z0.attached-fences-noncombustible-sra-existing",
+      "ca.state.z0.attached-fences-noncombustible-lra-new",
+      "ca.state.z0.attached-fences-noncombustible-lra-existing",
+      "ca.state.z0.no-new-combustible-fences-sra",
+      "ca.state.z0.no-new-combustible-fences-lra"
+    ],
+    "notes": "No rule in effect yet: the fence requirements are part of the pending Zone 0 regulations."
+  },
+  {
+    "code": "firewood_storage",
+    "aliases": [],
+    "title": "Firewood stored near the building",
+    "what_to_look_for": "Firewood piles within 30 feet of the house, or wood piles without a 10-foot bare-soil ring.",
+    "how_to_fix": "Move firewood more than 30 feet from the house (or fully cover it with a fire-resistant cover) and clear 10 feet of bare soil around piles farther out.",
+    "rule_ids": [
+      "ca.state.z1.firewood-outside-zone1-sra",
+      "ca.state.z2.woodpile-clearance-sra",
+      "ca.state.z0.no-firewood-sra-new",
+      "ca.state.z0.no-firewood-sra-existing",
+      "ca.state.z0.no-firewood-lra-new",
+      "ca.state.z0.no-firewood-lra-existing"
+    ]
+  },
+  {
+    "code": "propane_tank_clearance",
+    "aliases": [],
+    "title": "Propane tank or shed without clearance",
+    "what_to_look_for": "A propane (LPG) tank or small outbuilding with plants or flammable material close around it.",
+    "how_to_fix": "Clear 10 feet around the tank or shed to bare soil, and keep another 10 feet free of flammable vegetation.",
+    "rule_ids": [
+      "ca.state.zall.outbuildings-and-propane-tanks-sra",
+      "ca.state.z0.outbuildings-noncombustible-sra-new",
+      "ca.state.z0.outbuildings-noncombustible-sra-existing",
+      "ca.state.z0.outbuildings-noncombustible-lra-new",
+      "ca.state.z0.outbuildings-noncombustible-lra-existing"
+    ]
+  },
+  {
+    "code": "under_deck_combustibles",
+    "aliases": [],
+    "title": "Flammable material under a deck or stairs",
+    "what_to_look_for": "Plants, stored wood, leaves or other items under or next to a deck, balcony or stairs.",
+    "how_to_fix": "Clear everything that can burn from under and around decks, balconies and stairs.",
+    "rule_ids": [
+      "ca.state.z1.clear-under-decks-sra",
+      "ca.state.z0.clear-under-decks-and-stairs-sra-new",
+      "ca.state.z0.clear-under-decks-and-stairs-sra-existing",
+      "ca.state.z0.clear-under-decks-and-stairs-lra-new",
+      "ca.state.z0.clear-under-decks-and-stairs-lra-existing"
+    ]
+  }
+]

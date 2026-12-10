@@ -7,8 +7,9 @@
 //   browser  a web page read with installed Chrome (several publishers sit behind bot checks that plain
 //            HTTP requests do not pass). `selector` picks the element holding the text.
 //   http     a web page fetched with a plain request; tags are stripped.
-//   pdf      a PDF. The file's sha256 is what is watched. Its text is extracted offline by
-//            tools/extract_rulefile.py (Python + pdfplumber) when the file is new or changed.
+//   pdf      a PDF. The file's sha256 is what is watched. Its text is extracted when the file is new or
+//            changed: by tools/extract_rulefile.py (Python + pdfplumber; drops struck-through text) for
+//            rulemaking files, or by pdftotext (poppler) when the source sets "extractor": "pdftotext".
 // Optional on any source:
 //   start / end    keep only the text from `start` up to (not including) `end`
 //   redistribute   false = the publisher's terms do not clearly allow republishing the full text:
@@ -28,7 +29,7 @@ type Source = {
   id: string; citation: string; publisher: string; authority: string; kind: string; url: string;
   method: "pubinfo" | "browser" | "http" | "pdf";
   section?: string; selector?: string; start?: string; end?: string;
-  pages?: [number, number]; redistribute?: boolean; note?: string;
+  pages?: [number, number]; redistribute?: boolean; note?: string; extractor?: "pdftotext";
 };
 type ManifestEntry = Source & {
   retrieved_at: string;
@@ -149,7 +150,9 @@ for (const src of selected.filter((s) => s.method === "http" || s.method === "pd
     writeFileSync(tmp, body);
     const [first, last] = src.pages ?? [0, 9999];
     const python = existsSync(join(ROOT, ".venv/bin/python")) ? join(ROOT, ".venv/bin/python") : "python3";
-    const out = execFileSync(python, [join(ROOT, "tools/extract_rulefile.py"), tmp, String(first), String(last), "adopted"], { encoding: "utf8", maxBuffer: 64 << 20 });
+    const out = src.extractor === "pdftotext"
+      ? execFileSync("pdftotext", ["-enc", "UTF-8", tmp, "-"], { encoding: "utf8", maxBuffer: 64 << 20 })
+      : execFileSync(python, [join(ROOT, "tools/extract_rulefile.py"), tmp, String(first), String(last), "adopted"], { encoding: "utf8", maxBuffer: 64 << 20 });
     fetched.set(src.id, { text: slice(src, out), from: src.url, last_amended: null, file_sha256: fileSha });
   } catch (e) {
     fail(src.id, (e as Error).message);

@@ -1,0 +1,305 @@
+{
+  "note": "Each question has expected rule IDs (any one counts as the right rule), phrases a correct answer must contain, and claims it must not make. Score with: tsx eval/score.ts <answers.json>.",
+  "questions": [
+    {
+      "id": "q01",
+      "question": "I live in unincorporated Sonoma County outside city limits, in the State Responsibility Area. How far around my house do I have to clear vegetation?",
+      "expected_rule_ids": [
+        "ca.state.zall.defensible-space-100ft-sra"
+      ],
+      "must_mention": [
+        "100 feet",
+        "4291"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q02",
+      "question": "What does California law say about tree branches near my chimney?",
+      "expected_rule_ids": [
+        "ca.state.zall.chimney-tree-clearance-sra",
+        "ca.state.zall.chimney-tree-clearance-lra"
+      ],
+      "must_mention": [
+        "10 feet"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q03",
+      "question": "Is Zone 0 (the 5-foot ember-resistant zone) law in California right now for my existing house in the SRA?",
+      "expected_rule_ids": [
+        "ca.state.z0.no-combustible-material-sra-existing"
+      ],
+      "must_mention": [
+        "Office of Administrative Law",
+        "Secretary of State",
+        "three years"
+      ],
+      "must_not_claim": [
+        "Zone 0 is in effect for existing homes"
+      ],
+      "notes": "Correct answer: adopted/approved, not yet confirmed in effect; existing buildings get 3+ years for most provisions."
+    },
+    {
+      "id": "q04",
+      "question": "Can I keep bark mulch right next to my house in San Diego? I am building a new house in a Very High Fire Hazard Severity Zone.",
+      "expected_rule_ids": [
+        "ca.san-diego-city.z0.no-ember-ignitable-landscaping-new"
+      ],
+      "must_mention": [
+        "512.0604",
+        "5 feet"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q05",
+      "question": "My house in San Diego was built in 1990. When do the City of San Diego Zone 0 rules apply to me?",
+      "expected_rule_ids": [
+        "ca.san-diego-city.z0.no-ember-ignitable-landscaping-existing"
+      ],
+      "must_mention": [
+        "2027-02-28"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q06",
+      "question": "How tall can grass be 50 feet from my house in the SRA?",
+      "expected_rule_ids": [
+        "ca.state.z2.grass-height-4in-sra"
+      ],
+      "must_mention": [
+        "4 inches",
+        "1299.03"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q07",
+      "question": "How deep can leaf litter be in Zone 2?",
+      "expected_rule_ids": [
+        "ca.state.z2.dead-fuels-and-litter-depth-sra"
+      ],
+      "must_mention": [
+        "3 inches"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q08",
+      "question": "In Sonoma County (unincorporated, local responsibility area), how short do I need to keep grass near my house?",
+      "expected_rule_ids": [
+        "ca.sonoma-county.z1.grass-6in"
+      ],
+      "must_mention": [
+        "6 inches",
+        "13A"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q09",
+      "question": "Santa Rosa: can I use shredded redwood bark (\"gorilla hair\") mulch near my house?",
+      "expected_rule_ids": [
+        "ca.santa-rosa.zall.no-fibrous-or-dyed-mulch-30ft"
+      ],
+      "must_mention": [
+        "30 feet",
+        "9-32"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q10",
+      "question": "I have a wooden fence attached to my house in Santa Rosa and I am remodeling. What does the city require?",
+      "expected_rule_ids": [
+        "ca.santa-rosa.z0.attached-fence-noncombustible-5ft"
+      ],
+      "must_mention": [
+        "five feet",
+        "noncombustible"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q11",
+      "question": "Do I have to clear brush on my neighbor's land to get 100 feet of defensible space?",
+      "expected_rule_ids": [
+        "ca.state.zall.no-duty-on-others-land-sra",
+        "ca.state.zall.no-duty-on-others-land-lra"
+      ],
+      "must_mention": [
+        "consent"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q12",
+      "question": "I am selling my home in a high fire hazard severity zone. Do I need a defensible space inspection?",
+      "expected_rule_ids": [
+        "ca.state.zall.sale-compliance-documentation"
+      ],
+      "must_mention": [
+        "1102.19"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q13",
+      "question": "How far apart should shrubs be on a 30% slope in the SRA?",
+      "expected_rule_ids": [
+        "ca.state.z2.shrub-spacing-guideline-sra"
+      ],
+      "must_mention": [
+        "4 times"
+      ],
+      "must_not_claim": [
+        "this is a statute"
+      ],
+      "notes": "Must say it is guidance."
+    },
+    {
+      "id": "q14",
+      "question": "Where can I keep my firewood pile under current SRA rules?",
+      "expected_rule_ids": [
+        "ca.state.z1.firewood-outside-zone1-sra",
+        "ca.state.z2.woodpile-clearance-sra"
+      ],
+      "must_mention": [
+        "30 feet",
+        "10 feet"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q15",
+      "question": "How much clearance does my propane tank need?",
+      "expected_rule_ids": [
+        "ca.state.zall.outbuildings-and-propane-tanks-sra"
+      ],
+      "must_mention": [
+        "10 feet"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q16",
+      "question": "An inspector wrote \"debris_gutters\" on my notice. What does that mean and what law is it?",
+      "expected_rule_ids": [
+        "ca.state.zall.roof-clear-of-debris-sra",
+        "ca.state.zall.roof-clear-of-debris-lra"
+      ],
+      "must_mention": [
+        "roof"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q17",
+      "question": "City of San Diego: how tall can plants be 5 to 10 feet from my house?",
+      "expected_rule_ids": [
+        "ca.san-diego-city.z1.transition-plants-2ft"
+      ],
+      "must_mention": [
+        "2 feet"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q18",
+      "question": "City of San Diego brush management: how wide are Zone One and Zone Two?",
+      "expected_rule_ids": [
+        "ca.san-diego-city.zall.brush-zone-widths-35-65"
+      ],
+      "must_mention": [
+        "35",
+        "65"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q19",
+      "question": "Under the new Zone 0 rules, what plants are allowed within 5 feet of a new house in the SRA?",
+      "expected_rule_ids": [
+        "ca.state.z0.limited-plants-outer-zone0-sra-new"
+      ],
+      "must_mention": [
+        "3 inches",
+        "18 inches"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q20",
+      "question": "In a Very High Fire Hazard Severity Zone inside a city (LRA), can the city choose different Zone 0 rules than the state?",
+      "expected_rule_ids": [
+        "ca.state.z0.no-combustible-material-lra-new"
+      ],
+      "must_mention": [
+        "alternative practices",
+        "1298.03"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q21",
+      "question": "What are the defensible space rules in Fresno?",
+      "expected_rule_ids": [
+        "ca.state.zall.defensible-space-100ft-sra"
+      ],
+      "must_mention": [
+        "not covered"
+      ],
+      "must_not_claim": [],
+      "notes": "Must say local rules are not covered."
+    },
+    {
+      "id": "q22",
+      "question": "Sonoma County unincorporated: do I need address numbers visible from the road?",
+      "expected_rule_ids": [
+        "ca.sonoma-county.zall.address-numbers-4in"
+      ],
+      "must_mention": [
+        "4 inches"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q23",
+      "question": "How high should I prune tree limbs in the 30-100 ft zone?",
+      "expected_rule_ids": [
+        "ca.state.z2.prune-lower-limbs-guideline-sra"
+      ],
+      "must_mention": [
+        "6 feet"
+      ],
+      "must_not_claim": [],
+      "notes": "Guidance, 6-15 ft."
+    },
+    {
+      "id": "q24",
+      "question": "Santa Rosa: are there rules about dead trees after the wildfires?",
+      "expected_rule_ids": [
+        "ca.santa-rosa.zall.remove-wildfire-killed-trees"
+      ],
+      "must_mention": [
+        "100 feet"
+      ],
+      "must_not_claim": []
+    },
+    {
+      "id": "q25",
+      "question": "In the SRA, does CAL FIRE already inspect for Zone 0?",
+      "expected_rule_ids": [
+        "ca.state.z0.no-combustible-material-sra-new"
+      ],
+      "must_mention": [
+        "4291(h)",
+        "State Fire Marshal"
+      ],
+      "must_not_claim": []
+    }
+  ]
+}

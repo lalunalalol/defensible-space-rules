@@ -1,0 +1,30 @@
+name: Rule is wrong
+description: A rule's text, number, date or status does not match the law.
+labels: [data-error]
+body:
+  - type: input
+    id: rule_id
+    attributes:
+      label: Rule ID
+      placeholder: ca.state.z1.remove-dead-vegetation-sra
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source (link)
+      description: Statute, regulation, ordinance or agency notice. Not a blog or app.
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact words from the source
+    validations:
+      required: true

@@ -12,7 +12,7 @@
     "check-sources": "tsx scripts/fetch-sources.ts --check",
     "check-quotes": "tsx scripts/check-quotes.ts",
     "build": "tsx scripts/build.ts",
-    "mcp": "tsx mcp/server.ts",
+    "mcp": "tsx mcp/cli.ts",
     "package": "tsx scripts/build.ts && esbuild mcp/cli.ts --bundle --platform=node --format=esm --target=node20 --outfile=pkg/server.mjs --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\" --log-level=warning",
     "prepublishOnly": "npm test && npm run package",
     "mcp:http": "tsx mcp/cli.ts --http"

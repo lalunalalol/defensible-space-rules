@@ -1,8 +1,7 @@
 // MCP server for defensible-space-rules. Four tools over the bundled dataset; no network, no model.
-// Run: npm run build && npx tsx mcp/server.ts   (stdio)
+// Start it with mcp/cli.ts (npm run mcp, or the published package).
 import { readFileSync } from "node:fs";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
 import type { Bundle } from "../src/types.ts";
 import { rulesForPlace, explainFinding, cite, coverage } from "../src/query.ts";
@@ -74,9 +73,4 @@ export function createServer(bundle: Bundle) {
   );
 
   return server;
-}
-
-if (import.meta.url === `file://${process.argv[1]}`) {
-  const server = createServer(loadBundle());
-  await server.connect(new StdioServerTransport());
 }

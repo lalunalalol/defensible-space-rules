@@ -1,17 +1,22 @@
 # defensible-space-rules
 
-> California wildfire defensible-space rules as open JSON data. Each rule has its zone (0-5, 5-30, 30-100 ft), the requirement, how binding it is (statute / regulation / emergency regulation / local ordinance / official guideline), whether it is in effect, an exact quote of the law, and the date it was last verified. By Inga Nakhmanson. Data CC-BY-4.0. Not legal advice.
+> California wildfire defensible-space rules as open JSON data. Each rule has its zone (0-5, 5-30, 30-100 ft), who it applies to (SRA/LRA, fire hazard zone, new/existing building), the requirement, how binding it is (statute / regulation / emergency regulation / local ordinance / official guideline), whether it is in effect, caveats, an exact quote of the law, and the date it was last verified. By Inga Nakhmanson. Data CC-BY-4.0. Not legal advice.
 
-Status: pre-v0.1, rules in progress.
+Status: v0.1 draft. Statewide rules plus City of San Diego, City of Santa Rosa, unincorporated Sonoma County (partial).
 
 ## Data
+- [State rules](data/rules/ca/state.json): California statewide rules, including Zone 0 (adopted, not yet confirmed in effect)
+- [San Diego](data/rules/ca/san-diego-city.json), [Santa Rosa](data/rules/ca/santa-rosa.json), [Sonoma County](data/rules/ca/sonoma-county.json): local rules
+- [Findings](data/findings.json): inspection/photo findings linked to rules
+- [Coverage](data/coverage.json): what is and is not covered, per place
+- [Jurisdictions](data/jurisdictions.json): how to pick rules for a parcel
 - [Rule schema](schema/rule.schema.json): every field explained
-- [State rules](data/ca/state.json): California statewide rules
-- [Source manifest](sources/manifest.json): citations, URLs, hashes, last amendment
-- [Statute text](sources/text/): full text of each source law
+- [Source manifest](sources/manifest.json): citations, URLs, hashes
 
-## How to use
-- [README, section "For AI agents"](README.md): how to answer correctly from this data
-- Always give citation + quote, legal_force and status. "proposed" and "adopted_not_effective" are not enforceable.
-- If a city or county has no local file, say local rules are not covered yet.
+## Use
+- [MCP server](mcp/server.ts): tools rules_for_place, explain_finding, cite, coverage
+- [Skill](skill/SKILL.md): how to answer with it
+- [README, "For AI agents"](README.md): answering rules
+- Always give citation + quote, legal_force and status; pass on caveats. "adopted_not_effective" is not enforceable yet.
+- If coverage is partial or not_covered, say so.
 - Credit: "defensible-space-rules by Inga Nakhmanson"

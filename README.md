@@ -1,10 +1,10 @@
 # defensible-space-rules
 
-**California's wildfire defensible-space rules as open data, every rule tied to the law it comes from.**
+**California's wildfire defensible-space rules as open data, every rule tied to the exact words of the law.**
 
 By **Inga Nakhmanson** · Data: CC-BY-4.0 · Code: Apache-2.0
 
-> **Status: building toward v0.1.** The law sources are collected and hashed (`sources/`). Rules (`data/`) are being written now. Until v0.1, treat everything here as a draft.
+> **Status: v0.1 draft, in review.** Statewide rules plus three places (City of San Diego, City of Santa Rosa, unincorporated Sonoma County). Every quote is checked word for word against its source. Not yet reviewed by a fire official.
 
 ---
 
@@ -18,26 +18,27 @@ This dataset puts them in one place. For each rule it tells you:
 |---|---|
 | What do I have to do? | `requirement`, `plain_english` |
 | How far from the house? | `zone` (0 = 0–5 ft, 1 = 5–30 ft, 2 = 30–100 ft), `distance_ft` |
+| Does it apply to my parcel? | `applies_to`: SRA or LRA, fire hazard zone, new or existing building |
 | Is it law or advice? | `legal_force`: statute, regulation, emergency regulation, local ordinance, or official guideline |
-| Is it in force today? | `status`, `effective_from`, `effective_to` |
-| Where does it say that? | `source.citation`, `source.url`, and `source.quote` (the exact words of the law) |
-| Does my city or county change it? | local rules carry `overrides` pointing to the state rule they tighten |
+| Is it in force today? | `status`, `effective_from` |
+| What else should I know? | `caveats` (phase-in dates, enforcement limits, renumbering) |
+| Where does it say that? | `source.citation`, `source.url`, `source.quote` (the exact words) |
 | How current is it? | `last_verified` |
 
-Example (format only):
+### What is covered
 
-```json
-{
-  "id": "ca.state.z1.dead-vegetation",
-  "zone": "1",
-  "requirement": "Remove dead plants, grass and weeds.",
-  "legal_force": "statute",
-  "status": "in_effect",
-  "source": { "citation": "Cal. Pub. Res. Code § 4291(a)(1)", "quote": "…" },
-  "plain_english": "Clear out anything dead within 30 feet of the house.",
-  "last_verified": "2026-12-15"
-}
-```
+| Place | Coverage | Main sources |
+|---|---|---|
+| California (statewide) | complete | PRC § 4291, Gov. Code § 51182, Civ. Code § 1102.19, 14 CCR § 1299.03, Zone 0 regulations (14 CCR §§ 1298.04, 1299.03(d)), Board of Forestry General Guidelines |
+| City of San Diego | complete | SDMC § 512.0604 (Wildland-Urban Interface Code, Zones 0–2), SDMC § 142.0412 (brush management) |
+| City of Santa Rosa | complete | City Code ch. 9-32, ch. 18-46 |
+| Sonoma County (unincorporated) | partial | County Code ch. 13A |
+
+Details and known gaps: [`data/coverage.json`](data/coverage.json).
+
+### Zone 0 (0–5 feet) today
+
+The Board of Forestry's Zone 0 regulations were approved by the Office of Administrative Law on **2026-11-30**. They take effect when filed with the Secretary of State; that date was not confirmed when this version was built, so the statewide Zone 0 rules are marked `adopted_not_effective`. Existing buildings get 0, 3, or 3–5 years depending on the provision (see each rule's `caveats`). The City of San Diego has its own Zone 0 ordinance, in effect for new buildings since 2026-02-28 and for existing buildings from 2027-02-28.
 
 **This is not legal advice and not an inspection.** It helps you find and read the rules. Your local fire authority decides what applies to your property.
 
@@ -47,51 +48,70 @@ Example (format only):
 
 **Read this section before answering a user from this data.**
 
+### Ways in
+
+| Use | How |
+|---|---|
+| MCP server (4 tools) | `npm install && npm run build && npx tsx mcp/server.ts` (stdio). Tools: `rules_for_place`, `explain_finding`, `cite`, `coverage` |
+| Claude Skill | [`skill/SKILL.md`](skill/SKILL.md) |
+| Static JSON API | `npm run build` → `dist/api/v1/` (`places/<id>.json`, `rules/<id>.json`, `findings/<code>.json`, `coverage.json`), described in `dist/openapi.json` |
+| Whole dataset | `dist/rules.json`, `dist/rules.csv`, `dist/bundle.json`, `dist/llms-full.txt` |
+| Raw data | `data/rules/ca/*.json`, `data/findings.json`, `data/coverage.json`, `data/jurisdictions.json` |
+
 ### Where things are
 
 | Path | What it is |
 |---|---|
-| `data/ca/state.json` | Statewide rules (JSON array of rule objects) |
-| `data/ca/county/*.json`, `data/ca/city/*.json` | Local rules |
-| `schema/rule.schema.json` | JSON Schema for a rule. Every field is described there |
-| `sources/manifest.json` | Each legal source: citation, URL, retrieval time, SHA-256, last amendment |
-| `sources/text/<source_id>.txt` | The full text of each statute, whitespace-normalized |
+| `data/rules/ca/state.json` | Statewide rules |
+| `data/rules/ca/<place>.json` | Local rules (`san-diego-city`, `santa-rosa`, `sonoma-county`) |
+| `data/findings.json` | Things an inspector or a photo can show (e.g. `combustible_material_zone0`), linked to rule IDs |
+| `data/coverage.json` | What each place covers, what it does not, when last verified |
+| `data/jurisdictions.json` | How to pick rules for a parcel, and the three questions to ask |
+| `schema/*.schema.json` | JSON Schemas; every field is described there |
+| `sources/manifest.json` | Each source: citation, URL, retrieval time, SHA-256 |
+| `sources/text/` | Full source text (public law and government documents) |
+| `docs/no-legal-basis.md` | Common checklist numbers that are not in the law |
+| `eval/` | 25 homeowner questions, answer key, scorer |
 | `AGENTS.md` | Rules for agents that edit this repo |
-| `llms.txt` | Short machine-readable summary |
-
-Coming in v0.1: an MCP server, a static JSON API, and `llms-full.txt`.
 
 ### How to answer correctly
 
-1. **Quote, don't paraphrase the law.** Give `source.citation` and `source.quote`. The quote is checked word for word against `sources/text/`.
-2. **Say how binding it is.** Always state `legal_force` and `status`. `official_guideline` is advice, not law. `adopted_not_effective` and `proposed` are **not enforceable yet**.
-3. **Apply local rules.** If a local rule has `overrides: <id>`, it replaces or tightens that state rule in that place.
-4. **Admit gaps.** If a place has no local file, say "local rules for this place are not covered yet". Do not say there are none.
-5. **Check dates.** Mention `last_verified`. Rules with `effective_to` in the past no longer apply.
-6. **Credit the source:** "defensible-space-rules by Inga Nakhmanson".
+1. **Ask three things, or say what you assumed:** SRA or LRA; fire hazard severity zone; new or existing building. They change which rules apply.
+2. **Quote, don't paraphrase the law.** Give `source.citation` and `source.quote`.
+3. **Say how binding it is.** State `legal_force` and `status`. `official_guideline` is advice. `adopted_not_effective` is **not enforceable yet**.
+4. **Pass on the caveats.** They hold phase-in dates and enforcement limits.
+5. **Add local rules to state rules.** A local rule usually adds to the state rule; if numbers differ, give both.
+6. **Admit gaps.** If coverage is `partial` or `not_covered`, say so. Do not say there are no local rules.
+7. **Credit the source:** "defensible-space-rules by Inga Nakhmanson".
 
 ### Which state law applies
 
 | Area | Law |
 |---|---|
-| State Responsibility Area (SRA, mostly unincorporated) | Pub. Res. Code § 4291 |
-| Very High Fire Hazard Severity Zone in a Local Responsibility Area (LRA, mostly cities) | Gov. Code § 51182 |
-| 0–5 ft "ember-resistant zone" (Zone 0) | Gov. Code § 51182.4 directs the Board of Forestry to adopt it. **Check each Zone 0 rule's `status`** |
+| State Responsibility Area (SRA, CAL FIRE protects it) | Pub. Res. Code § 4291; 14 CCR §§ 1299.01–1299.05 |
+| Very High Fire Hazard Severity Zone in a Local Responsibility Area (LRA, mostly cities) | Gov. Code § 51182; Zone 0: 14 CCR §§ 1298.01–1298.04 |
 | Selling a home in a high or very high hazard zone | Civ. Code § 1102.19 |
 
 ### Stable IDs
 
-Rule IDs (`ca.state.z1.dead-vegetation`) never change meaning. When the law changes, the old rule gets `effective_to` and `superseded_by`, and a new rule is added. Safe to store and link.
+`<state>.<place>.z<zone>.<slug>`, e.g. `ca.state.z1.remove-dead-vegetation-sra`. Suffixes: `-sra` / `-lra` when the same rule exists for both areas; `-new` / `-existing` when new and existing buildings have different dates. IDs never change meaning: when the law changes, the old rule gets `effective_to` and `superseded_by`, and a new rule is added.
 
 ---
 
-## Using and checking the data
+## How the data is kept honest
+
+- **Every quote is checked** against the stored source text (`npm run check-quotes`). A rule cannot cite a source that is not in `sources/manifest.json`.
+- **Statutes** come from the Legislature's official bulk download (`downloads.leginfo.legislature.ca.gov`), with effective dates and amendment history.
+- **Regulation and local code text** hosted by commercial code publishers (Westlaw for the CCR, Municode, eCode360) is cached locally and not committed; only quotes and hashes are public. CI warns instead of checking those quotes.
+- **Board of Forestry Zone 0 text** is extracted from the Board's rulemaking file with struck-through (deleted) text removed (`tools/extract_rulefile.py`).
+- **A weekly check** re-fetches every source and opens a GitHub issue when anything changes.
 
 ```bash
 npm install
-npm test                   # schema, IDs, links, dates; plus fixture tests
-npm run fetch-sources      # re-download the law text (official bulk download; --browser to read the web pages) and update hashes
-npm run check-sources      # compare live law text to stored hashes; exit 3 if anything changed
+npm test                   # schema, IDs, quotes, findings, coverage, MCP server, eval scorer
+npm run build              # dist/
+npm run fetch-sources      # re-download sources and update hashes (--only <id>)
+npm run check-sources      # compare live sources to stored hashes; exit 3 if anything changed
 ```
 
 ## Cite
@@ -102,5 +122,5 @@ See [CITATION.cff](CITATION.cff).
 
 ## License
 
-- Data (`data/`, `sources/`, `schema/`): [CC-BY-4.0](LICENSE). Credit "defensible-space-rules by Inga Nakhmanson". Statute text in `sources/text/` is public law and is included for verification.
-- Code (`scripts/`, `test/`): [Apache-2.0](LICENSE-CODE).
+- Data (`data/`, `sources/`, `schema/`): [CC-BY-4.0](LICENSE). Credit "defensible-space-rules by Inga Nakhmanson". Law text in `sources/text/` is public law and is included for verification.
+- Code (`scripts/`, `src/`, `mcp/`, `test/`, `tools/`): [Apache-2.0](LICENSE-CODE).

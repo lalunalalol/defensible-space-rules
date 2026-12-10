@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lalunalalol/defensible-space-rules",
+  "title": "California Defensible Space Rules",
+  "description": "California wildfire defensible-space rules, each with a citation and exact quote of the law.",
+  "repository": {
+    "url": "https://github.com/lalunalalol/defensible-space-rules",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "defensible-space-rules",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

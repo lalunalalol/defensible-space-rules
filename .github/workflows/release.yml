@@ -1,0 +1,22 @@
+name: release
+# On a version tag: test, build, attach dist files to a GitHub release. npm and MCP Registry publishing stay manual.
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run package
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/rules.json dist/rules.csv dist/bundle.json dist/llms-full.txt dist/dataset.jsonld dist/openapi.json --title "$GITHUB_REF_NAME" --notes "See CHANGELOG.md."

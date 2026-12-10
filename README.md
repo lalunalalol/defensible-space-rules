@@ -52,7 +52,7 @@ The Board of Forestry's Zone 0 regulations were approved by the Office of Admini
 
 | Use | How |
 |---|---|
-| MCP server (4 tools) | `npm install && npm run build && npx tsx mcp/server.ts` (stdio). Tools: `rules_for_place`, `explain_finding`, `cite`, `coverage` |
+| MCP server (4 tools) | `npx -y defensible-space-rules` (stdio; once published to npm). From a clone: `npm install && npm run package && node pkg/server.mjs`. Add `--http` for Streamable HTTP on `$PORT` at `/mcp`. Tools: `rules_for_place`, `explain_finding`, `cite`, `coverage` |
 | Claude Skill | [`skill/SKILL.md`](skill/SKILL.md) |
 | Static JSON API | `npm run build` → `dist/api/v1/` (`places/<id>.json`, `rules/<id>.json`, `findings/<code>.json`, `coverage.json`), described in `dist/openapi.json` |
 | Whole dataset | `dist/rules.json`, `dist/rules.csv`, `dist/bundle.json`, `dist/llms-full.txt` |

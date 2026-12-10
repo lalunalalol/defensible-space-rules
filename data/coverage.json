@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-10",
+  "labels": {
+    "complete": "All defensible-space maintenance rules for this place that we know of are in the data, each quoted from its source.",
+    "partial": "Some rules are in the data; the gaps are listed. Do not answer as if the list were complete.",
+    "not_covered": "Nothing researched yet. Say so; do not guess."
+  },
+  "jurisdictions": [
+    {
+      "id": "ca.state",
+      "name": "California (statewide)",
+      "level": "state",
+      "status": "complete",
+      "rule_file": "data/rules/ca/state.json",
+      "last_verified": "2026-12-10",
+      "covered": [
+        "PRC § 4291 (SRA)",
+        "Gov. Code § 51182 (LRA Very High FHSZ)",
+        "Civ. Code § 1102.19 (sale disclosure)",
+        "14 CCR § 1299.03 Zone 1 and Zone 2 (SRA, as officially published)",
+        "Zone 0 regulations 14 CCR §§ 1298.04 (LRA) and 1299.03(d) (SRA), adopted, OAL-approved 2026-11-30, not yet confirmed in effect",
+        "Board of Forestry General Guidelines for Creating Defensible Space (2006), as official guidance"
+      ],
+      "not_covered": [
+        "14 CCR §§ 1299.04-1299.05 (additional clearance, alternative methods)",
+        "Building standards for new construction (Cal. Building Code ch. 7A / Wildland-Urban Interface Code)",
+        "Insurance discounts (Cal. Code Regs. tit. 10, § 2644.9)",
+        "PRC § 4291.3 (optional firebreaks up to 300 ft for listed facilities)"
+      ]
+    },
+    {
+      "id": "ca.san-diego-city",
+      "name": "City of San Diego",
+      "level": "city",
+      "status": "complete",
+      "rule_file": "data/rules/ca/san-diego-city.json",
+      "last_verified": "2026-12-10",
+      "covered": [
+        "San Diego Wildland-Urban Interface Code, SDMC § 512.0604 (Zones 0, 1, 2), effective 2026-02-28",
+        "Brush management, SDMC § 142.0412"
+      ],
+      "not_covered": [
+        "Zone 3 (100-200 ft, only where the Fire Code Official requires it)",
+        "Vacant-lot and evacuation-roadway clearing (SDMC § 512.0604(k)-(l))",
+        "Landscape plan requirements for new development (SDMC § 512.0603)"
+      ],
+      "notes": "Applies in the City's Wildland-Urban Interface Areas (state Fire Hazard Severity Zones plus City-designated areas). San Diego County (unincorporated) is a different jurisdiction and is not covered."
+    },
+    {
+      "id": "ca.sonoma-county",
+      "name": "Sonoma County (unincorporated)",
+      "level": "county",
+      "status": "partial",
+      "rule_file": "data/rules/ca/sonoma-county.json",
+      "last_verified": "2026-12-10",
+      "covered": [
+        "Sonoma County Code ch. 13A (defensible space and hazardous vegetation), improved LRA parcels and unimproved parcels"
+      ],
+      "not_covered": [
+        "Sonoma County Fire Safety Ordinance (Code ch. 13) local fire code amendments: not reviewed",
+        "Fire protection district rules (e.g. Sonoma County Fire District, Sonoma Valley Fire District) that may add requirements"
+      ],
+      "notes": "Improved parcels in the SRA follow the state rules (14 CCR 1299.01-1299.05). Cities inside the county (e.g. Santa Rosa) have their own rules. No county Zone 0 ordinance was found as of 2026-12-10."
+    },
+    {
+      "id": "ca.santa-rosa",
+      "name": "City of Santa Rosa",
+      "level": "city",
+      "status": "complete",
+      "rule_file": "data/rules/ca/santa-rosa.json",
+      "last_verified": "2026-12-10",
+      "covered": [
+        "Santa Rosa City Code ch. 9-32 (Hazardous Vegetation and Fuels Management)",
+        "Santa Rosa Wildland-Urban Interface Code amendments (ch. 18-46): fences, vegetation compliance at permit final"
+      ],
+      "not_covered": [],
+      "notes": "Applies inside the City's Wildland-Urban Interface Fire Area map (2009), which includes Very High FHSZ. Ch. 9-32 makes the state 14 CCR 1299.03 Zone 1/Zone 2 rules apply to these city parcels. Santa Rosa Fire Code ch. 18-44 on eCode360 contains only the adoption section; no defensible-space amendments were found there."
+    },
+    {
+      "id": "ca.el-cerrito",
+      "name": "City of El Cerrito",
+      "level": "city",
+      "status": "not_covered",
+      "rule_file": null,
+      "last_verified": null,
+      "covered": [],
+      "not_covered": [
+        "All local rules"
+      ],
+      "notes": "Planned (V1)."
+    },
+    {
+      "id": "ca.los-angeles-county",
+      "name": "Los Angeles County",
+      "level": "county",
+      "status": "not_covered",
+      "rule_file": null,
+      "last_verified": null,
+      "covered": [],
+      "not_covered": [
+        "All local rules"
+      ],
+      "notes": "Planned (V1)."
+    }
+  ]
+}

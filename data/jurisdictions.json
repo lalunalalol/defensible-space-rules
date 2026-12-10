@@ -1,0 +1,66 @@
+{
+  "note": "How to pick rules for a place. State rules always apply; then add the rules of the county (unincorporated areas only) or the city the parcel is in. Within each file, keep the rules whose applies_to matches the parcel.",
+  "questions_to_ask": [
+    {
+      "key": "responsibility_area",
+      "question": "Is the parcel in the State Responsibility Area (SRA, CAL FIRE protects it) or a Local Responsibility Area (LRA, a city or county fire department protects it)?",
+      "how_to_check": "California State Fire Marshal Fire Hazard Severity Zone maps (osfm.fire.ca.gov, 'Fire Hazard Severity Zones'), or ask the local fire department. Most parcels inside city limits are LRA."
+    },
+    {
+      "key": "hazard_zone",
+      "question": "What is the parcel's Fire Hazard Severity Zone: Very High, High, Moderate, or none?",
+      "how_to_check": "Same FHSZ maps. In the LRA, Gov. Code § 51182 and the Zone 0 rules apply only in Very High zones."
+    },
+    {
+      "key": "structures",
+      "question": "Is the building new or existing? For Zone 0, 'existing' means built, under construction, or permit application for initial construction submitted before the Zone 0 regulations take effect.",
+      "how_to_check": "Building permit date."
+    }
+  ],
+  "places": [
+    {
+      "id": "ca.state",
+      "match": {
+        "state": "CA"
+      },
+      "rule_files": [
+        "data/rules/ca/state.json"
+      ]
+    },
+    {
+      "id": "ca.san-diego-city",
+      "match": {
+        "city": "San Diego",
+        "county": "San Diego"
+      },
+      "rule_files": [
+        "data/rules/ca/state.json",
+        "data/rules/ca/san-diego-city.json"
+      ]
+    },
+    {
+      "id": "ca.sonoma-county",
+      "match": {
+        "county": "Sonoma",
+        "city": null
+      },
+      "rule_files": [
+        "data/rules/ca/state.json",
+        "data/rules/ca/sonoma-county.json"
+      ],
+      "notes": "Unincorporated Sonoma County only."
+    },
+    {
+      "id": "ca.santa-rosa",
+      "match": {
+        "city": "Santa Rosa",
+        "county": "Sonoma"
+      },
+      "rule_files": [
+        "data/rules/ca/state.json",
+        "data/rules/ca/santa-rosa.json"
+      ],
+      "notes": "County Chapter 13A does not apply inside city limits."
+    }
+  ]
+}

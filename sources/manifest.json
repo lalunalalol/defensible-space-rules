@@ -101,6 +101,65 @@
       "last_amended": "Amended by Stats. 2020, Ch. 36, Sec. 12. (AB 3364) Effective January 1, 2021.",
       "effective_date": "2021-01-01",
       "text_file": "sources/text/ca-civ-1102.19.txt"
+    },
+    {
+      "id": "ca-ccr-14-zone0-2026-adopted",
+      "citation": "14 CCR §§ 1298.01–1298.04, 1299.01–1299.03 (Zone 0 emergency rulemaking, text as approved by the Board on November 5, 2026)",
+      "publisher": "State Board of Forestry and Fire Protection",
+      "authority": "official-gov",
+      "kind": "regulation-rulemaking-file",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "method": "pdf",
+      "pages": [
+        35,
+        52
+      ],
+      "start": "§ 1298.01. Purpose.",
+      "note": "Rulemaking file 2026-1116-02ER, pages 1033-1050 (Rule Text). Text is extracted with tools/extract_rulefile.py: struck-through (deleted) text is dropped. Effective dates in the text are placeholders for OAL to fill in. Pre-publication text: re-verify quotes against the official CCR once published.",
+      "retrieved_at": "2026-12-10T04:39:36.217Z",
+      "retrieved_from": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "sha256": "5162e0fec27227009e570d51d39b8392c0da2d915d93049866e287ab7387fafc",
+      "file_sha256": "439c3dd80d0e053a67ccd87008e86abefce3dc618814611ce2ff4cd8893b700b",
+      "chars": 27662,
+      "last_amended": null,
+      "text_file": "sources/text/ca-ccr-14-zone0-2026-adopted.txt"
+    },
+    {
+      "id": "ca-oal-zone0-2026-action",
+      "citation": "Office of Administrative Law, Recent Actions on Emergency Regulations, file 2026-1116-02ER",
+      "publisher": "California Office of Administrative Law",
+      "authority": "official-gov",
+      "kind": "regulatory-status",
+      "url": "https://oal.ca.gov/emergency_regulations/recent_actions_taken_on_emergency_regulations/",
+      "method": "http",
+      "start": "2026-1116-02ER",
+      "end": "2026-1116-04EE",
+      "retrieved_at": "2026-12-10T04:39:37.196Z",
+      "retrieved_from": "https://oal.ca.gov/emergency_regulations/recent_actions_taken_on_emergency_regulations/",
+      "sha256": "56d246c2786123dfebaf053314b698022e805bd696666ff2505fdea583f22395",
+      "chars": 240,
+      "last_amended": null,
+      "text_file": "sources/text/ca-oal-zone0-2026-action.txt"
+    },
+    {
+      "id": "ca-ccr-14-1299.03",
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03 (official CCR, as published)",
+      "publisher": "Office of Administrative Law / Westlaw (official CCR publisher)",
+      "authority": "official-gov",
+      "kind": "regulation",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "method": "browser",
+      "selector": "#co_document",
+      "start": "Defensible space is required to be maintained at all times",
+      "end": "Credits",
+      "redistribute": false,
+      "note": "Official CCR text. Full text is cached locally, not committed (publisher terms); quotes and hashes are public.",
+      "retrieved_at": "2026-12-10T04:41:30.154Z",
+      "retrieved_from": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "sha256": "daaf411637526ced8916e5b1ef5b23bda628d32b2570e04c556d74b17fca33ef",
+      "chars": 3319,
+      "last_amended": null,
+      "text_file": "sources/cache/ca-ccr-14-1299.03.txt"
     }
   ]
 }

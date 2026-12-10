@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { checkQuotes } from "../scripts/check-quotes.ts";
 
-const DATA = new URL("../data/", import.meta.url).pathname;
+const DATA = new URL("../data/rules/", import.meta.url).pathname;
 
 function ruleFile(sourceId: string, quote: string): string {
   const dir = mkdtempSync(join(tmpdir(), "dsr-"));

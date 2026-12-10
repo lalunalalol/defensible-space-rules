@@ -1,5 +1,5 @@
 // Validates rule files: schema, unique IDs, overrides/superseded_by targets, date order.
-// Usage: tsx scripts/validate.ts [file-or-dir ...]   (default: data/)
+// Usage: tsx scripts/validate.ts [file-or-dir ...]   (default: data/rules/)
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";
@@ -77,7 +77,7 @@ export function validate(paths: string[]): string[] {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const targets = process.argv.slice(2);
-  const errors = validate(targets.length ? targets : [join(ROOT, "data")]);
+  const errors = validate(targets.length ? targets : [join(ROOT, "data/rules")]);
   if (errors.length) {
     console.error(errors.join("\n"));
     console.error(`\n${errors.length} problem(s)`);

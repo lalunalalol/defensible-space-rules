@@ -16,6 +16,6 @@ for (const file of readdirSync(join(FIX, "invalid"))) {
   });
 }
 
-test("data/ is valid", () => {
-  assert.deepEqual(validate([new URL("../data/", import.meta.url).pathname]), []);
+test("data/rules/ is valid", () => {
+  assert.deepEqual(validate([new URL("../data/rules/", import.meta.url).pathname]), []);
 });

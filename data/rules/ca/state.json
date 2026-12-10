@@ -1,0 +1,3377 @@
+[
+  {
+    "id": "ca.state.zall.defensible-space-100ft-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Maintain defensible space of 100 feet from each side and the front and rear of the structure, but not beyond the property line. Fuels must be maintained and spaced so that a wildfire would be unlikely to ignite the structure.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Pub. Res. Code § 4291(a)(1)(A)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "quote": "Maintain defensible space of 100 feet from each side and from the front and rear of the structure, but not beyond the property line",
+      "source_id": "ca-prc-4291"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep the first 100 feet around your home (up to your property line) cleared and spaced so a wildfire is unlikely to reach the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older.",
+      "The detailed Zone 1 and Zone 2 requirements are set by the Board of Forestry regulations (14 CCR § 1299.03 for the SRA); local ordinances may require more."
+    ]
+  },
+  {
+    "id": "ca.state.zall.chimney-tree-clearance-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Remove the part of any tree that extends within 10 feet of the outlet of a chimney or stovepipe.",
+    "measure": {
+      "subject": "tree_branch",
+      "attribute": "distance_to_chimney_outlet",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Pub. Res. Code § 4291(a)(2)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "quote": "Remove that portion of a tree that extends within 10 feet of the outlet of a chimney or stovepipe.",
+      "source_id": "ca-prc-4291"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Cut back tree branches so none are within 10 feet of a chimney or stovepipe opening.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.no-dead-wood-near-building-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Keep any tree, shrub, or other plant next to or overhanging a building free of dead or dying wood.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Pub. Res. Code § 4291(a)(3)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "quote": "Maintain a tree, shrub, or other plant adjacent to or overhanging a building free of dead or dying wood.",
+      "source_id": "ca-prc-4291"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Remove dead branches from trees and shrubs that touch or hang over the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.roof-clear-of-debris-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 0
+    },
+    "requirement": "Keep the roof free of leaves, needles, and other vegetative material.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Pub. Res. Code § 4291(a)(4)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "quote": "Maintain the roof of a structure free of leaves, needles, or other vegetative materials.",
+      "source_id": "ca-prc-4291"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep leaves and pine needles off the roof.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.building-standards-certification-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": null
+    },
+    "requirement": "Before building or rebuilding after a fire (when a building permit is required), get a certification from the local building official that the plans meet state and local building standards, including the wildfire building standards of Gov. Code § 51189(b); after construction, get the final inspection report. Give copies to the insurer on request.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Pub. Res. Code § 4291(a)(5)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "quote": "shall obtain a certification from the local building official that the dwelling or structure, as proposed to be built, complies with all applicable state and local building standards",
+      "source_id": "ca-prc-4291"
+    },
+    "photo_checkable": "no",
+    "plain_english": "If you build or rebuild, get written proof from the building department that the home meets the wildfire building code, and keep the final inspection report for your insurer.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.no-duty-on-others-land-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "A person is not required to manage fuels on land they have no legal right to manage, or to enter or alter another owner's property without consent. Clearing on a neighbor's land requires the neighbor's written consent.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Pub. Res. Code § 4291(b)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+      "quote": "A person is not required under this section to manage fuels on land if that person does not have the legal right to manage fuels",
+      "source_id": "ca-prc-4291"
+    },
+    "photo_checkable": "no",
+    "plain_english": "You only have to clear your own land; you never have to clear a neighbor's land, and you need their written OK to do it.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.defensible-space-100ft-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Maintain defensible space of 100 feet from each side and the front and rear of the structure, but not beyond the property line. Fuels must be maintained and spaced so that a wildfire would be unlikely to ignite the structure.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Gov. Code § 51182(a)(1)(A)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "quote": "Maintain defensible space of 100 feet from each side and from the front and rear of the structure, but not beyond the property line",
+      "source_id": "ca-gov-51182"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep the first 100 feet around your home (up to your property line) cleared and spaced so a wildfire is unlikely to reach the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older.",
+      "The detailed Zone 1 and Zone 2 requirements are set by the Board of Forestry regulations (14 CCR § 1299.03 for the SRA); local ordinances may require more."
+    ]
+  },
+  {
+    "id": "ca.state.zall.chimney-tree-clearance-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Remove the part of any tree that extends within 10 feet of the outlet of a chimney or stovepipe.",
+    "measure": {
+      "subject": "tree_branch",
+      "attribute": "distance_to_chimney_outlet",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Gov. Code § 51182(a)(2)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "quote": "Remove that portion of a tree that extends within 10 feet of the outlet of a chimney or stovepipe.",
+      "source_id": "ca-gov-51182"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Cut back tree branches so none are within 10 feet of a chimney or stovepipe opening.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.no-dead-wood-near-building-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Keep any tree, shrub, or other plant next to or overhanging a building free of dead or dying wood.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Gov. Code § 51182(a)(3)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "quote": "Maintain a tree, shrub, or other plant adjacent to or overhanging a building free of dead or dying wood.",
+      "source_id": "ca-gov-51182"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Remove dead branches from trees and shrubs that touch or hang over the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.roof-clear-of-debris-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 0
+    },
+    "requirement": "Keep the roof free of leaves, needles, and other vegetative material.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Gov. Code § 51182(a)(4)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "quote": "Maintain the roof of a structure free of leaves, needles, or other vegetative materials.",
+      "source_id": "ca-gov-51182"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep leaves and pine needles off the roof.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.building-standards-certification-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": null
+    },
+    "requirement": "Before building or rebuilding after a fire (when a building permit is required), get a certification from the local building official that the plans meet state and local building standards, including the wildfire building standards of Gov. Code § 51189(b); after construction, get the final inspection report. Give copies to the insurer on request.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Gov. Code § 51182(a)(5)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "quote": "shall obtain a certification from the local building official that the dwelling or structure, as proposed to be built, complies with all applicable state and local building standards",
+      "source_id": "ca-gov-51182"
+    },
+    "photo_checkable": "no",
+    "plain_english": "If you build or rebuild, get written proof from the building department that the home meets the wildfire building code, and keep the final inspection report for your insurer.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.no-duty-on-others-land-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "A person is not required to manage fuels on land they have no legal right to manage, or to enter or alter another owner's property without consent. Clearing on a neighbor's land requires the neighbor's written consent.",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2025-10-13",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Gov. Code § 51182(b)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182.",
+      "quote": "A person is not required under this section to manage fuels on land if that person does not have the legal right to manage fuels",
+      "source_id": "ca-gov-51182"
+    },
+    "photo_checkable": "no",
+    "plain_english": "You only have to clear your own land; you never have to clear a neighbor's land, and you need their written OK to do it.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "effective_from is the date the current version of the section took effect; the requirement itself is older."
+    ]
+  },
+  {
+    "id": "ca.state.zall.sale-compliance-documentation",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA",
+        "LRA"
+      ],
+      "hazard_zone": [
+        "HFHSZ",
+        "VHFHSZ"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "When selling a home in a high or very high fire hazard severity zone, the seller must give the buyer documentation that the property complies with PRC § 4291 or the local vegetation management ordinance (or, where none is available, the seller and buyer sign an agreement that the buyer will obtain it).",
+    "legal_force": "statute",
+    "status": "in_effect",
+    "effective_from": "2021-01-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Civ. Code § 1102.19(a)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.19",
+      "quote": "shall provide to the buyer documentation stating that the property is in compliance with Section 4291 of the Public Resources Code or local vegetation management ordinances",
+      "source_id": "ca-civ-1102.19"
+    },
+    "photo_checkable": "no",
+    "plain_english": "If you sell a home in a high or very high fire hazard zone, you must give the buyer proof of a defensible space inspection, or the buyer must agree to get one after closing.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Applies on and after July 1, 2021. Where no local ordinance or inspection program exists, the buyer may get the documentation within one year of closing (subdivision (b))."
+    ]
+  },
+  {
+    "id": "ca.state.z1.remove-dead-vegetation-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "In Zone 1 (within 30 feet of the building), remove all dead or dying grass, plants, shrubs, trees, branches, leaves, weeds and pine needles, including on the roof and in rain gutters.",
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(a)(1)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Remove all dead or dying grass, plants, shrubs, trees, branches, leaves, weeds, and pine needles from the Zone",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Within 30 feet of the house, remove everything dead: grass, plants, leaves, needles and branches, including on the roof and in gutters.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z1.dead-branches-and-chimney-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "In Zone 1, remove dead tree or shrub branches that overhang roofs, are below or next to windows, or are next to walls, and keep all branches at least 10 feet from chimney and stovepipe outlets.",
+    "measure": {
+      "subject": "tree_branch",
+      "attribute": "distance_to_chimney_outlet",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(a)(2)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Remove dead tree or shrub branches that overhang roofs, below or adjacent to windows, or which are adjacent to wall surfaces, and keep all branches a minimum of ten feet (10 ft.) away from chimney and stovepipe outlets.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Cut dead branches over the roof or near windows and walls, and keep every branch 10 feet from the chimney.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z1.firewood-outside-zone1-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Move exposed firewood piles out of Zone 1 unless they are completely covered in a fire-resistant material.",
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(a)(3)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Relocate exposed firewood piles outside of Zone 1 unless they are completely covered in a fire resistant material.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep firewood more than 30 feet from the house, unless it is fully covered with a fire-resistant cover.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z1.clear-under-decks-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Remove flammable vegetation and items that could catch fire next to or under combustible decks, balconies and stairs.",
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(a)(4)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Remove flammable vegetation and items that could catch fire which are adjacent to or under combustible decks, balconies and stairs.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Clear plants and anything that can burn from under and around wooden decks, balconies and stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z2.fuel-spacing-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2 (30 to 100 feet), create horizontal and vertical spacing among shrubs and trees using the Fuel Separation method, the Continuous Tree Canopy method, or both.",
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(b)(1)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "In this zone create horizontal and vertical spacing among shrubs and trees using the “Fuel Separation” method, the “Continuous Tree Canopy” method or a combination of both to achieve defensible space clearance requirements.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 30 to 100 feet, thin shrubs and trees so there are gaps between them and between the ground plants and the tree branches.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z2.dead-fuels-and-litter-depth-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2, remove dead and dying woody surface and aerial fuels; loose surface litter (leaves, needles, twigs, bark, cones, small branches) may be up to 3 inches deep.",
+    "measure": {
+      "subject": "surface_litter",
+      "attribute": "depth",
+      "operator": "<=",
+      "value": 3,
+      "unit": "in"
+    },
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-10-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(b)(2)(A)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Dead and dying woody surface fuels and aerial fuels shall be removed. Loose surface litter, normally consisting of fallen leaves or needles, twigs, bark, cones, and small branches, shall be permitted to a maximum depth of three inches (3 in.).",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 30 to 100 feet, remove dead wood; fallen leaves and needles can stay only up to 3 inches deep.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z2.grass-height-4in-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "In Zone 2, cut annual grasses and forbs down to a maximum height of 4 inches.",
+    "measure": {
+      "subject": "annual_grass",
+      "attribute": "height",
+      "operator": "<=",
+      "value": 4,
+      "unit": "in"
+    },
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(b)(2)(B)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Cut annual grasses and forbs down to a maximum height of four inches (4 in.).",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "From 30 to 100 feet, mow dry grass and weeds to 4 inches or shorter.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z2.woodpile-clearance-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "2",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Exposed wood piles in Zone 2 must have at least 10 feet of clearance, down to bare mineral soil, in all directions.",
+    "measure": {
+      "subject": "woodpile",
+      "attribute": "bare_soil_clearance",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(b)(2)(C)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "All exposed wood piles must have a minimum of ten feet (10 ft.) of clearance, down to bare mineral soil, in all directions.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Woodpiles farther out need a 10-foot ring of bare dirt around them.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.zall.outbuildings-and-propane-tanks-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Outbuildings and LPG (propane) tanks need 10 feet of clearance to bare mineral soil, plus no flammable vegetation for another 10 feet around them.",
+    "measure": {
+      "subject": "outbuilding_or_lpg_tank",
+      "attribute": "bare_soil_clearance",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(c)(1)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "“Outbuildings” and Liquid Propane Gas (LPG) storage tanks shall have the following minimum clearance: ten feet (10 ft.) of clearance to bare mineral soil and no flammable vegetation for an additional ten feet (10 ft.) around their exterior.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Sheds and propane tanks need 10 feet of bare dirt around them, and no flammable plants for 10 feet beyond that.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.zall.protect-water-quality-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ]
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Protect water quality: do not clear vegetation to bare mineral soil and avoid heavy equipment in and around streams and seasonal drainages; keep soil disturbance to a minimum on steep slopes.",
+    "legal_force": "regulation",
+    "status": "in_effect",
+    "effective_from": "2013-07-01",
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(c)(2)",
+      "url": "https://govt.westlaw.com/calregs/Document/I47E4A92E5B4D11EC976B000D3A7C4BC3?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)",
+      "quote": "Protect water quality. Do not clear vegetation to bare mineral soil and avoid the use of heavy equipment in and around streams and seasonal drainages.",
+      "source_id": "ca-ccr-14-1299.03"
+    },
+    "photo_checkable": "no",
+    "plain_english": "Near creeks and on steep slopes, do not strip the ground bare or use heavy machinery.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Zone 0 amendments approved by OAL on 2026-11-30 (file 2026-1116-02ER) renumber this section ((a) becomes (f), (b) becomes (g), (c) becomes (h)), make Zone 1 run from 5 to 30 feet, and reword parts of Zone 1 once they are filed with the Secretary of State. This row will be superseded then."
+    ]
+  },
+  {
+    "id": "ca.state.z0.no-combustible-material-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(1)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(1) Except as set forth herein, no Combustible Material is permitted within Zone 0 whenever flammable vegetative conditions exist; this includes but is not limited to: vegetative debris, plastic and wood items, and mulches such as bark and woodchips.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-combustible-material-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(1)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(1) Except as set forth herein, no Combustible Material is permitted within Zone 0 whenever flammable vegetative conditions exist; this includes but is not limited to: vegetative debris, plastic and wood items, and mulches such as bark and woodchips.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-combustible-material-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(1)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(1) Except as set forth herein, no Combustible Material is permitted within Zone 0 whenever flammable vegetative conditions exist; this includes but is not limited to: vegetative debris, plastic and wood items, and mulches such as bark and woodchips.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-combustible-material-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No combustible material within 5 feet of the building, including vegetative debris, plastic and wood items, and bark or wood-chip mulch (temporary mulch exceptions for erosion during construction or an emergency).",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(1)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(1) Except as set forth herein, no Combustible Material is permitted within Zone 0 whenever flammable vegetative conditions exist; this includes but is not limited to: vegetative debris, plastic and wood items, and mulches such as bark and woodchips.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Nothing that can burn within 5 feet of the house: no bark or wood-chip mulch, dead leaves, or wood and plastic items.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.roof-and-gutters-clear-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new",
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the roof and rain gutters free of leaves, needles, and other combustible material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(2)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(2) The roof and rain gutters of a Building or Structure shall be kept free of leaves, needles, and other Combustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep the roof and gutters clean of leaves and needles.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Existing buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.roof-and-gutters-clear-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new",
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the roof and rain gutters free of leaves, needles, and other combustible material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(2)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(2) The roof and rain gutters of an Occupied Structure shall be kept free of leaves, needles, and other Combustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep the roof and gutters clean of leaves and needles.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Existing buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.clear-under-decks-and-stairs-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the areas under decks, balconies, pergolas, and stairs free of vegetation and other combustible material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(3)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(3) The areas underneath decks, balconies, pergolas, and stairs shall be kept free of Vegetation and other Combustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Nothing that can burn, and no plants, under decks, balconies, pergolas or stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.clear-under-decks-and-stairs-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the areas under decks, balconies, pergolas, and stairs free of vegetation and other combustible material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(3)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(3) The areas underneath decks, balconies, pergolas, and stairs shall be kept free of Vegetation and other Combustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Nothing that can burn, and no plants, under decks, balconies, pergolas or stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.clear-under-decks-and-stairs-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the areas under decks, balconies, pergolas, and stairs free of vegetation and other combustible material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(3)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(3) The areas underneath decks, balconies, pergolas, and stairs shall be kept free of Vegetation and other Combustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Nothing that can burn, and no plants, under decks, balconies, pergolas or stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.clear-under-decks-and-stairs-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Keep the areas under decks, balconies, pergolas, and stairs free of vegetation and other combustible material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(3)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(3) The areas underneath decks, balconies, pergolas, and stairs shall be kept free of Vegetation and other Combustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Nothing that can burn, and no plants, under decks, balconies, pergolas or stairs.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-firewood-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No firewood may be stored within 5 feet of the building.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(4)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(4) No firewood shall be stored in Zone 0.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Do not store firewood within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-firewood-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No firewood may be stored within 5 feet of the building.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(4)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(4) No firewood shall be stored in Zone 0.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Do not store firewood within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-firewood-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No firewood may be stored within 5 feet of the building.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(4)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(4) No firewood shall be stored in Zone 0.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Do not store firewood within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-firewood-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No firewood may be stored within 5 feet of the building.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(4)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(4) No firewood shall be stored in Zone 0.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Do not store firewood within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-new-trees-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No new trees may be planted within 5 feet of the building. Existing trees may stay if they meet the tree maintenance requirements.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(5)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "No new Trees are permitted within Zone 0. Existing Trees meeting the requirements of this Section 1299.03(d)(5) may remain.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Do not plant new trees within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-new-trees-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No new trees may be planted within 5 feet of the building. Existing trees may stay if they meet the tree maintenance requirements.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(5)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "No new Trees are permitted within Zone 0. Existing Trees meeting the requirements in this Section 1298.04(b)(5) may remain.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Do not plant new trees within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.tree-dead-branches-and-chimney-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new",
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Trees within 5 feet of the building must have no dead or dying branches, and live branches must be at least 10 feet from chimney and stovepipe outlets.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(5)(A)-(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Be maintained to ensure that there are no dead or dying branches; (B) Be maintained to ensure that live Tree branches are at least ten (10) feet away from chimney and stovepipe outlets;",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Trees right next to the house: remove dead branches and keep branches 10 feet from the chimney.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Existing buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.tree-dead-branches-and-chimney-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new",
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Trees within 5 feet of the building must have no dead or dying branches, and live branches must be at least 10 feet from chimney and stovepipe outlets.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(5)(A)-(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Be maintained to ensure that there are no dead or dying branches; (B) Be maintained to ensure that live Tree branches are at least ten (10) feet away from chimney and stovepipe outlets;",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Trees right next to the house: remove dead branches and keep branches 10 feet from the chimney.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Existing buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.tree-branch-clearances-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Trees within 5 feet of the building: no live branches under eaves (or within 1 foot of the building where there is no eave); remove ladder fuels in the first 6 feet from the ground or one third of tree height, whichever is smaller; live branches at least 5 feet above the roof, at least 5 feet from an attached deck, stairs or pergola, and at least 2 feet from windows, doors and vents.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(5)(C)-(F)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(E) Be maintained to ensure that live Tree branches are at least five (5) feet above a roof; and (F) Be maintained to ensure that live Tree branches are at least five (5) feet from a deck, stairs, or pergola that is attached to a Building or Structure, and at least two (2) feet from windows, doors, or vents on a Building or Structure.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Trees next to the house: no branches under the eaves, nothing low that lets fire climb, and branches at least 5 feet above the roof and 2 feet from windows and vents.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.tree-branch-clearances-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Trees within 5 feet of the building: no live branches under eaves (or within 1 foot of the building where there is no eave); remove ladder fuels in the first 6 feet from the ground or one third of tree height, whichever is smaller; live branches at least 5 feet above the roof, at least 5 feet from an attached deck, stairs or pergola, and at least 2 feet from windows, doors and vents.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(5)(C)-(F)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(E) Be maintained to ensure that live Tree branches are at least five (5) feet above a roof; and (F) Be maintained to ensure that live Tree branches are at least five (5) feet from a deck, stairs, or pergola that is attached to a Building or Structure, and at least two (2) feet from windows, doors, or vents on a Building or Structure.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Trees next to the house: no branches under the eaves, nothing low that lets fire climb, and branches at least 5 feet above the roof and 2 feet from windows and vents.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.tree-branch-clearances-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Trees within 5 feet of the building: no live branches under eaves (or within 1 foot of the building where there is no eave); remove ladder fuels in the first 6 feet from the ground or one third of tree height, whichever is smaller; live branches at least 5 feet above the roof, at least 5 feet from an attached deck, stairs or pergola, and at least 2 feet from windows, doors and vents.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(5)(C)-(F)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(E) Be maintained to ensure that live Tree branches are at least five (5) feet above a roof; and (F) Be maintained to ensure that live Tree branches are at least five (5) feet from a deck, stairs, or pergola that is attached to an Occupied Structure",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Trees next to the house: no branches under the eaves, nothing low that lets fire climb, and branches at least 5 feet above the roof and 2 feet from windows and vents.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.tree-branch-clearances-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Trees within 5 feet of the building: no live branches under eaves (or within 1 foot of the building where there is no eave); remove ladder fuels in the first 6 feet from the ground or one third of tree height, whichever is smaller; live branches at least 5 feet above the roof, at least 5 feet from an attached deck, stairs or pergola, and at least 2 feet from windows, doors and vents.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(5)(C)-(F)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(E) Be maintained to ensure that live Tree branches are at least five (5) feet above a roof; and (F) Be maintained to ensure that live Tree branches are at least five (5) feet from a deck, stairs, or pergola that is attached to an Occupied Structure",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Trees next to the house: no branches under the eaves, nothing low that lets fire climb, and branches at least 5 feet above the roof and 2 feet from windows and vents.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three years after the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.wall-buffer-1ft-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 1 foot from the wall, or out to the eave if farther (up to 5 feet).",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_wall",
+      "operator": ">=",
+      "value": 1,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(6)(A)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) There shall be a minimum one (1) foot Vegetation- and Combustible Material-free buffer spanning from the edge of the wall out at least one (1) foot or to the eave (whichever is farthest, up to five (5) feet);",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep at least the first foot next to the walls (out to the edge of the eaves, up to 5 feet) completely bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.wall-buffer-1ft-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 1 foot from the wall, or out to the eave if farther (up to 5 feet).",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_wall",
+      "operator": ">=",
+      "value": 1,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(6)(A)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) There shall be a minimum one (1) foot Vegetation- and Combustible Material-free buffer spanning from the edge of the wall out at least one (1) foot or to the eave (whichever is farthest, up to five (5) feet);",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep at least the first foot next to the walls (out to the edge of the eaves, up to 5 feet) completely bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.wall-buffer-1ft-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 1 foot from the wall, or out to the eave if farther (up to 5 feet).",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_wall",
+      "operator": ">=",
+      "value": 1,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(6)(A)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) There shall be a minimum one (1) foot Vegetation- and Combustible Material-free buffer spanning from the edge of the wall out at least one (1) foot or to the eave (whichever is farthest, up to five (5) feet);",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep at least the first foot next to the walls (out to the edge of the eaves, up to 5 feet) completely bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.wall-buffer-1ft-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 1 foot from the wall, or out to the eave if farther (up to 5 feet).",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_wall",
+      "operator": ">=",
+      "value": 1,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(6)(A)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) There shall be a minimum one (1) foot Vegetation- and Combustible Material-free buffer spanning from the edge of the wall out at least one (1) foot or to the eave (whichever is farthest, up to five (5) feet);",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep at least the first foot next to the walls (out to the edge of the eaves, up to 5 feet) completely bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.deck-buffer-5ft-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 5 feet out from the edge of any attached deck, stairs, or pergola.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_attached_deck",
+      "operator": ">=",
+      "value": 5,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(6)(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(B) There shall be a minimum five (5) feet of Vegetation- and Combustible Material-free buffer spanning out from the edge of any attached deck, stairs, or pergola;",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 5 feet around an attached deck, stairs or pergola bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.deck-buffer-5ft-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 5 feet out from the edge of any attached deck, stairs, or pergola.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_attached_deck",
+      "operator": ">=",
+      "value": 5,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(6)(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(B) There shall be a minimum five (5) feet of Vegetation- and Combustible Material-free buffer spanning out from the edge of any attached deck, stairs, or pergola;",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 5 feet around an attached deck, stairs or pergola bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.deck-buffer-5ft-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 5 feet out from the edge of any attached deck, stairs, or pergola.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_attached_deck",
+      "operator": ">=",
+      "value": 5,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(6)(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(B) There shall be a minimum five (5) feet of Vegetation- and Combustible Material-free buffer spanning out from the edge of any attached deck, stairs, or pergola;",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 5 feet around an attached deck, stairs or pergola bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.deck-buffer-5ft-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 5 feet out from the edge of any attached deck, stairs, or pergola.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_attached_deck",
+      "operator": ">=",
+      "value": 5,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(6)(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(B) There shall be a minimum five (5) feet of Vegetation- and Combustible Material-free buffer spanning out from the edge of any attached deck, stairs, or pergola;",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 5 feet around an attached deck, stairs or pergola bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.window-door-vent-buffer-2ft-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 2 feet out from any window, door, or vent.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_window_door_vent",
+      "operator": ">=",
+      "value": 2,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(6)(C)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(C) There shall be a minimum of two (2) feet of Vegetation- and Combustible Material-free buffer spanning out from the edge of any window, door, or vent on the Building or Structure.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 2 feet around every window, door and vent bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.window-door-vent-buffer-2ft-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 2 feet out from any window, door, or vent.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_window_door_vent",
+      "operator": ">=",
+      "value": 2,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(6)(C)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(C) There shall be a minimum of two (2) feet of Vegetation- and Combustible Material-free buffer spanning out from the edge of any window, door, or vent on the Building or Structure.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 2 feet around every window, door and vent bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.window-door-vent-buffer-2ft-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 2 feet out from any window, door, or vent.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_window_door_vent",
+      "operator": ">=",
+      "value": 2,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(6)(C)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(C) There shall be a minimum of two (2) feet of Vegetation- and Combustible Material-free buffer spanning out from any window, door, or vent on the Occupied Structure.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 2 feet around every window, door and vent bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.window-door-vent-buffer-2ft-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "A vegetation- and combustible-free buffer of at least 2 feet out from any window, door, or vent.",
+    "measure": {
+      "subject": "vegetation_or_combustible",
+      "attribute": "distance_from_window_door_vent",
+      "operator": ">=",
+      "value": 2,
+      "unit": "ft"
+    },
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(6)(C)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(C) There shall be a minimum of two (2) feet of Vegetation- and Combustible Material-free buffer spanning out from any window, door, or vent on the Occupied Structure.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep 2 feet around every window, door and vent bare of plants and anything that burns.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.limited-plants-outer-zone0-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "In the rest of Zone 0 (beyond the buffers), only these plants are allowed: non-woody plants up to 3 inches tall (lawns, ground covers); non-woody plants 3 to 18 inches tall in plantings of at most 1 square foot, set at least 2 feet apart; non-woody plants up to 18 inches in unaffixed, non-combustible pots of up to 5 gallons, set at least 2 feet apart; and trees that meet the tree requirements. All free of dead material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(7)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Non-Woody Plants no more than three (3) inches tall free of dead or dying materials are permitted, including lawns and ground covers. (B) Non-Woody Plants between three (3) and eighteen (18) inches tall free of dead or dying material are permitted if they are in plantings no more than one (1) square foot in area; and are set apart from each other, as measured from the plants’ widest points, by at least two (2) feet.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.limited-plants-outer-zone0-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "In the rest of Zone 0 (beyond the buffers), only these plants are allowed: non-woody plants up to 3 inches tall (lawns, ground covers); non-woody plants 3 to 18 inches tall in plantings of at most 1 square foot, set at least 2 feet apart; non-woody plants up to 18 inches in unaffixed, non-combustible pots of up to 5 gallons, set at least 2 feet apart; and trees that meet the tree requirements. All free of dead material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(7)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Non-Woody Plants no more than three (3) inches tall free of dead or dying materials are permitted, including lawns and ground covers. (B) Non-Woody Plants between three (3) and eighteen (18) inches tall free of dead or dying material are permitted if they are in plantings no more than one (1) square foot in area; and are set apart from each other, as measured from the plants’ widest points, by at least two (2) feet.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.limited-plants-outer-zone0-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "In the rest of Zone 0 (beyond the buffers), only these plants are allowed: non-woody plants up to 3 inches tall (lawns, ground covers); non-woody plants 3 to 18 inches tall in plantings of at most 1 square foot, set at least 2 feet apart; non-woody plants up to 18 inches in unaffixed, non-combustible pots of up to 5 gallons, set at least 2 feet apart; and trees that meet the tree requirements. All free of dead material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(7)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "may have Vegetation if any of the following conditions are met: (A) Non-Woody Plants no more than three (3) inches tall free of dead or dying materials are permitted, including lawns and ground covers.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.limited-plants-outer-zone0-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "In the rest of Zone 0 (beyond the buffers), only these plants are allowed: non-woody plants up to 3 inches tall (lawns, ground covers); non-woody plants 3 to 18 inches tall in plantings of at most 1 square foot, set at least 2 feet apart; non-woody plants up to 18 inches in unaffixed, non-combustible pots of up to 5 gallons, set at least 2 feet apart; and trees that meet the tree requirements. All free of dead material.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(7)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "may have Vegetation if any of the following conditions are met: (A) Non-Woody Plants no more than three (3) inches tall free of dead or dying materials are permitted, including lawns and ground covers.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "In the rest of the 5-foot zone, only low green plants are allowed: lawn or ground cover under 3 inches, small clumps under 18 inches set 2 feet apart, or small non-plastic pots 2 feet apart.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.attached-fences-noncombustible-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Fences and gates may not be attached to the building unless made entirely of noncombustible material; any fence or gate attached to or within 1 foot of the building needs a 5-foot noncombustible section from the point of attachment.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(8)(A)-(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Fences and gates shall not be attached to a Building or Structure, unless they are constructed entirely from Noncombustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.attached-fences-noncombustible-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Fences and gates may not be attached to the building unless made entirely of noncombustible material; any fence or gate attached to or within 1 foot of the building needs a 5-foot noncombustible section from the point of attachment.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(8)(A)-(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Fences and gates shall not be attached to a Building or Structure, unless they are constructed entirely from Noncombustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.attached-fences-noncombustible-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Fences and gates may not be attached to the building unless made entirely of noncombustible material; any fence or gate attached to or within 1 foot of the building needs a 5-foot noncombustible section from the point of attachment.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(8)(A)-(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Fences and gates shall not be attached to an Occupied Structure, unless they are constructed entirely from Noncombustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.attached-fences-noncombustible-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Fences and gates may not be attached to the building unless made entirely of noncombustible material; any fence or gate attached to or within 1 foot of the building needs a 5-foot noncombustible section from the point of attachment.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(8)(A)-(B)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(A) Fences and gates shall not be attached to an Occupied Structure, unless they are constructed entirely from Noncombustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "A fence or gate that touches the house must be metal or another noncombustible material for its first 5 feet.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-new-combustible-fences-sra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new",
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No new fences or gates within 5 feet of the building unless made entirely of noncombustible material. Repairs of existing fences and gates are exempt.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(8)(C)-(D)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(C) No new fences or gates are permitted within five (5) feet of a Building or Structure, unless they are constructed entirely from Noncombustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Any new fence or gate within 5 feet of the house must be noncombustible; repairing an old one is fine.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Existing buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.no-new-combustible-fences-lra",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new",
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "No new fences or gates within 5 feet of the building unless made entirely of noncombustible material. Repairs of existing fences and gates are exempt.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(8)(C)-(D)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(C) No new fences or gates are permitted within five (5) feet of an Occupied Structure, unless they are constructed entirely from Noncombustible Material.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Any new fence or gate within 5 feet of the house must be noncombustible; repairing an old one is fine.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Existing buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.outbuildings-noncombustible-sra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Outbuildings (under 120 sq ft, such as wood or bike sheds) are not allowed within 5 feet of the building unless built entirely of noncombustible materials.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(9)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(9) Outbuildings, including but not limited to wood sheds and bike sheds, are not permitted in Zone 0 unless they are constructed entirely of Noncombustible materials.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No wooden or plastic sheds within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.outbuildings-noncombustible-sra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Outbuildings (under 120 sq ft, such as wood or bike sheds) are not allowed within 5 feet of the building unless built entirely of noncombustible materials.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1299.03(d)(9)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(9) Outbuildings, including but not limited to wood sheds and bike sheds, are not permitted in Zone 0 unless they are constructed entirely of Noncombustible materials.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No wooden or plastic sheds within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by the CAL FIRE Director (not less than three years).",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "SRA: CAL FIRE will not change defensible space inspection practices, forms or enforcement for the ember-resistant zone until the State Fire Marshal posts a written finding that the Legislature funded it (PRC § 4291(h))."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.outbuildings-noncombustible-lra-new",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "new"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Outbuildings (under 120 sq ft, such as wood or bike sheds) are not allowed within 5 feet of the building unless built entirely of noncombustible materials.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(9)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(9) Outbuildings, including but not limited to wood sheds and bike sheds, are not permitted in Zone 0 unless they are constructed entirely of Noncombustible Materials.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No wooden or plastic sheds within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "New buildings: applies from the effective date.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  },
+  {
+    "id": "ca.state.z0.outbuildings-noncombustible-lra-existing",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "VHFHSZ"
+      ],
+      "structures": [
+        "existing"
+      ]
+    },
+    "zone": "0",
+    "distance_ft": {
+      "from": 0,
+      "to": 5
+    },
+    "requirement": "Outbuildings (under 120 sq ft, such as wood or bike sheds) are not allowed within 5 feet of the building unless built entirely of noncombustible materials.",
+    "legal_force": "emergency_regulation",
+    "status": "adopted_not_effective",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Cal. Code Regs. tit. 14, § 1298.04(b)(9)",
+      "url": "https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/bof-website/regulations/proposed-rule-packages/zone-0-defensible-space/rulemaking-file.pdf",
+      "quote": "(9) Outbuildings, including but not limited to wood sheds and bike sheds, are not permitted in Zone 0 unless they are constructed entirely of Noncombustible Materials.",
+      "source_id": "ca-ccr-14-zone0-2026-adopted"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "No wooden or plastic sheds within 5 feet of the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Existing buildings: applies three to five years after the effective date, on a timeline set by local ordinance with a written finding by the local fire agency.",
+      "Approved by the Office of Administrative Law on 2026-11-30 as emergency regulations (file 2026-1116-02ER). They take effect when filed with the Secretary of State; that date was not confirmed when this row was written, so status stays adopted_not_effective. Quote is from the text the Board approved on 2026-11-05; re-verify against the official CCR once published.",
+      "Emergency regulations lapse after 180 days unless re-adopted or made permanent.",
+      "New vs existing: a building is \"existing\" if it was built, under construction, or its building-permit application for initial construction was submitted before the regulations take effect.",
+      "LRA: the local fire agency may adopt alternative practices by ordinance with substantially similar effect (14 CCR § 1298.03; Gov. Code § 51182(f)). Check the city or county."
+    ],
+    "status_evidence": {
+      "source_id": "ca-oal-zone0-2026-action",
+      "quote": "Defensible Space Zone 0 Title 14, Adopt Sections: 1298.01, 1298.02, 1298.03, 1298.04 Amend Sections: 1299.01, 1299.02, 1299.03 Tony Andersen Ph: (916) 653-8007 Approved, November 30, 2026"
+    }
+  }
+]

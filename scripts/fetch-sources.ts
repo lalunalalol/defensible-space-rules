@@ -18,6 +18,7 @@
 // Usage: tsx scripts/fetch-sources.ts [--only <id>] [--check] [--browser]
 //   --check    fetch and compare only; write nothing; exit 3 if any source changed (for scheduled CI)
 //   --browser  read statutes from their web pages instead of the bulk download
+//   --skip-browser  skip sources that need Chrome (CI runners have no Chrome, and some publishers block them); check those locally
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
@@ -56,13 +57,15 @@ const args = process.argv.slice(2);
 const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
 const checkOnly = args.includes("--check");
 const forceBrowser = args.includes("--browser");
+const skipBrowser = args.includes("--skip-browser");
 
 const { sources } = JSON.parse(readFileSync(SOURCES, "utf8")) as { sources: Source[] };
 const manifest: { sources: ManifestEntry[] } = existsSync(MANIFEST)
   ? JSON.parse(readFileSync(MANIFEST, "utf8"))
   : { sources: [] };
 const previous = new Map(manifest.sources.map((s) => [s.id, s]));
-const selected = sources.filter((s) => !only || s.id === only);
+const selected = sources.filter((s) => (!only || s.id === only) && !(skipBrowser && s.method === "browser"));
+if (skipBrowser) console.log(`skipped (need Chrome, check locally): ${sources.filter((s) => s.method === "browser").map((s) => s.id).join(", ")}`);
 if (!selected.length) throw new Error(`no source with id ${only}`);
 
 const textFileFor = (s: Source) => `sources/${s.redistribute === false ? "cache" : "text"}/${s.id}.txt`;

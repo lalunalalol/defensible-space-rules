@@ -1,6 +1,6 @@
 {
   "name": "defensible-space-rules",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "description": "California defensible-space rules as open, cited, AI-ready data.",
   "author": "Inga Nakhmanson",
@@ -11,17 +11,21 @@
     "test": "tsx --test test/*.test.ts",
     "fetch-sources": "tsx scripts/fetch-sources.ts",
     "check-sources": "tsx scripts/fetch-sources.ts --check",
-    "check-quotes": "tsx scripts/check-quotes.ts"
+    "check-quotes": "tsx scripts/check-quotes.ts",
+    "build": "tsx scripts/build.ts",
+    "mcp": "tsx mcp/server.ts"
   },
   "engines": {
     "node": ">=20"
   },
   "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "playwright": "^1.62.1",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
   }
 }

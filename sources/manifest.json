@@ -250,6 +250,26 @@
       "chars": 26951,
       "last_amended": null,
       "text_file": "sources/text/ca-san-diego-city-sdmc-142-04.txt"
+    },
+    {
+      "id": "ca-sonoma-county-code-13a",
+      "citation": "Sonoma County Code ch. 13A, Duty to Maintain Defensible Space and Abate Hazardous Vegetation and Combustible Material (Ord. No. 6314, as amended by Ord. No. 6542)",
+      "publisher": "County of Sonoma (Municode Library, official code host)",
+      "authority": "official-gov",
+      "kind": "local_ordinance",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "method": "browser",
+      "selector": "#codesContent",
+      "start": "Sec. 13A-1. - Purpose.",
+      "end": "Sec. 13-91. - Violation",
+      "redistribute": false,
+      "note": "Text cached locally, not committed (commercial code host); quotes and hashes are public.",
+      "retrieved_at": "2026-12-10T04:56:42.337Z",
+      "retrieved_from": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "sha256": "7d06cdb06bc099e7b0e2d4daa69c2ca5c9099b8bba9724ae10d8e195c919f9dc",
+      "chars": 16247,
+      "last_amended": null,
+      "text_file": "sources/cache/ca-sonoma-county-code-13a.txt"
     }
   ]
 }

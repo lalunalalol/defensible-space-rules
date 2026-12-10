@@ -1,0 +1,608 @@
+[
+  {
+    "id": "ca.sonoma-county.z1.defensible-space-30ft",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Maintain a 30-foot defensible space around all structures: grass cut to 6 inches or less (not to bare mineral soil), tree branches limbed up 6 feet from the ground, shrubs maintained, and climbing vines kept clear of dead material or removed from trees and structures.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(1)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Maintain a thirty-foot defensible space around all structures.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep the first 30 feet around every building maintained: short grass, trees limbed up, shrubs and vines kept clean.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.z1.grass-6in",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Within the 30-foot defensible space, cut grass to 6 inches or less; do not cut to bare mineral soil.",
+    "measure": {
+      "subject": "grass",
+      "attribute": "height",
+      "operator": "<=",
+      "value": 6,
+      "unit": "in"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(1)(a)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "The grass needs to be cut six inches (6\") or less. Do not cut to bare mineral soil.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Within 30 feet, mow grass to 6 inches or shorter, but do not scrape it to bare dirt.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Sonoma County uses 6 inches within 30 feet; the state SRA regulation uses 4 inches in Zone 2 (30-100 ft).",
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.z1.tree-limbs-6ft",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Within the 30-foot defensible space, limb tree branches up 6 feet from the ground.",
+    "measure": {
+      "subject": "tree_lower_limbs",
+      "attribute": "height_above_ground",
+      "operator": ">=",
+      "value": 6,
+      "unit": "ft"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(1)(b)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "The tree branches need to be limbed up six feet (6') from the ground.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Trim tree branches up to 6 feet above the ground near the house.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.z1.vines-clear",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "1",
+    "distance_ft": {
+      "from": 0,
+      "to": 30
+    },
+    "requirement": "Climbing vines must be kept clear of dead and dying material or removed from trees and structures.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(1)(d)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Climbing vines must be maintained to be clear of dead and dying materials or removed from trees and structures.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Keep vines on the house or trees free of dead growth, or remove them.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.more-than-30ft-may-be-required",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 30,
+      "to": 100
+    },
+    "requirement": "Additional defensible space out to 100 feet from all structures may be required depending on slope, fuel load and fuel type.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(2)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Additional defensible space outward to one hundred feet (100') from all structures may be required depending on the property slope, fuel load and/or fuel type.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "no",
+    "plain_english": "On steep or brushy land, the county can require clearing out to 100 feet.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.roadway-frontage-10ft",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": null
+    },
+    "requirement": "Within 10 feet of roadway frontage: remove dead and dying vegetation, remove tree branches up to 6 feet above the ground, and trim grass to 4 inches or less (not to bare soil).",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(3)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Within ten feet (10') of roadway frontage:",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Along the road edge of your property (10 feet in), remove dead plants, limb trees to 6 feet and keep grass under 4 inches.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Distance here is from the roadway frontage, not from the structure.",
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.chimney-10ft",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Remove all portions of trees within 10 feet of chimney and stovepipe outlets, maintained year round.",
+    "measure": {
+      "subject": "tree_branch",
+      "attribute": "distance_to_chimney_outlet",
+      "operator": ">=",
+      "value": 10,
+      "unit": "ft"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(4)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Remove all portions of trees within ten feet (10') of chimney and/or stovepipe outlets.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep all tree parts 10 feet from the chimney, all year.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.dead-wood-overhanging",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 100
+    },
+    "requirement": "Keep trees next to or overhanging a structure free of dead or dying wood.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(5)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Maintain trees adjacent to or overhanging a structure free of dead/dying wood.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Remove dead branches from trees over or next to buildings.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.roof-and-gutters",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 0
+    },
+    "requirement": "Keep the roof of any structure free of leaves, needles and dead wood; remove leaves, needles, branches and debris from the roof and gutters.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(6)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Remove any leaves, needles, branches, or debris from the roof and/or gutters.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Keep roofs and gutters clean.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.spark-arrester",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 0
+    },
+    "requirement": "Install a spark arrester on chimney and stovepipe outlets, made of heavy wire mesh with openings no larger than 1/2 inch.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(7)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "The spark arrester must be constructed of heavy wire mesh with openings not to exceed one-half inch (½\").",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Put a spark arrester screen (1/2-inch mesh or finer) on the chimney.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.address-numbers-4in",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": null
+    },
+    "requirement": "Post street address numbers at least 4 inches tall, clearly visible from the road (on the house, and also at the driveway if the house sits back).",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(8)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Provide street address numbers that are clearly visible from the roadside, minimum height: Four inches (4\").",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "yes",
+    "plain_english": "Put 4-inch reflective address numbers where firefighters can see them from the road.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.limbs-within-6ft-of-ground",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": null
+    },
+    "requirement": "Remove all tree limbs and branches within 6 feet of the ground.",
+    "measure": {
+      "subject": "tree_lower_limbs",
+      "attribute": "height_above_ground",
+      "operator": ">=",
+      "value": 6,
+      "unit": "ft"
+    },
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(9)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Remove all tree limbs and branches within six feet (6') of the ground.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Cut off tree branches lower than 6 feet.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "The text does not limit this to 30 or 100 feet from a structure.",
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.remove-dead-vegetation",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Improved parcels (with a structure) in the unincorporated county outside the State Responsibility Area. In the SRA, 14 CCR 1299.01-1299.05 applies to improved parcels instead (Sec. 13A-1)."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": null
+    },
+    "requirement": "Remove dead and dying vegetation from the property.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(a)(10)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "Remove dead/dying vegetation from property.",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Remove dead plants anywhere on the property.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  },
+  {
+    "id": "ca.sonoma-county.zall.unimproved-parcels-10ft",
+    "jurisdiction": {
+      "level": "county",
+      "name": "Sonoma County (unincorporated)"
+    },
+    "applies_to": {
+      "responsibility_area": [
+        "SRA",
+        "LRA"
+      ],
+      "hazard_zone": [
+        "any"
+      ],
+      "notes": "Unimproved parcels (no structure) in the unincorporated county, SRA and LRA."
+    },
+    "zone": "all",
+    "distance_ft": {
+      "from": 0,
+      "to": 10
+    },
+    "requirement": "On unimproved parcels (no structure), in both SRA and LRA: within 10 feet of structures and roadway frontage remove flammable vegetation and dead vegetation, trim grass to under 4 inches (unless needed for erosion control), prune trees to at least 6 feet above grade; remove combustible material from the property.",
+    "legal_force": "local_ordinance",
+    "status": "in_effect",
+    "effective_from": null,
+    "effective_to": null,
+    "overrides": null,
+    "source": {
+      "citation": "Sonoma County Code § 13A-4(b)",
+      "url": "https://library.municode.com/ca/sonoma_county/codes/code_of_ordinances?nodeId=CH13ADUMADESPABHAVECOMA",
+      "quote": "For unimproved parcels in the state responsibility area and local responsibility area:",
+      "source_id": "ca-sonoma-county-code-13a"
+    },
+    "photo_checkable": "partial",
+    "plain_english": "Empty lots: clear 10 feet along roads and next to neighbors' buildings, and remove trash and combustibles.",
+    "last_verified": "2026-12-10",
+    "caveats": [
+      "Ordinance No. 6314 adopted 2020-06-09 (Chapter 13A amended in its entirety); exact effective date not stated in the code text.",
+      "Exempt: agricultural crops and operations, agricultural buildings, cannabis cultivation and its buildings; defensible space is still required around dwellings and residential accessory structures (Sec. 13A-4(c)).",
+      "Any interested person may sue for injunctive relief or damages over a violation (Sec. 13A-8)."
+    ]
+  }
+]

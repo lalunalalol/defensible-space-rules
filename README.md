@@ -29,8 +29,8 @@ This dataset puts them in one place. For each rule it tells you:
 
 | Place | Coverage | Main sources |
 |---|---|---|
-| California (statewide) | complete | PRC § 4291, Gov. Code § 51182, Civ. Code § 1102.19, 14 CCR § 1299.03, Zone 0 regulations (14 CCR §§ 1298.04, 1299.03(d)), Board of Forestry General Guidelines |
-| City of San Diego | complete | SDMC § 512.0604 (Wildland-Urban Interface Code, Zones 0–2), SDMC § 142.0412 (brush management) |
+| California (statewide) | partial (no 14 CCR 1299.04–.05 yet) | PRC § 4291, Gov. Code § 51182, Civ. Code § 1102.19, 14 CCR § 1299.03, Zone 0 regulations (14 CCR §§ 1298.04, 1299.03(d)), Board of Forestry General Guidelines |
+| City of San Diego | partial (no vacant-lot or Zone 3 rules yet) | SDMC § 512.0604 (Wildland-Urban Interface Code, Zones 0–2), SDMC § 142.0412 (brush management) |
 | City of Santa Rosa | complete | City Code ch. 9-32, ch. 18-46 |
 | Sonoma County (unincorporated) | partial | County Code ch. 13A |
 

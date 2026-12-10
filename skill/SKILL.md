@@ -25,4 +25,4 @@ Use the `defensible-space-rules` MCP server. It returns rules tied to the exact 
 7. End with the `attribution` line and "not legal advice".
 
 ## Zone 0 (0–5 ft) in one line
-State Zone 0 regulations were approved by the Office of Administrative Law on 2026-11-30 and start when filed with the Secretary of State. Check each rule's `status`; do not say they are in effect unless the data says so. Some cities (San Diego) already have their own Zone 0 ordinance in effect.
+State Zone 0 regulations were approved by the Office of Administrative Law on 2026-11-30 and start when filed with the Secretary of State; in the SRA, PRC § 4291(g)(1) also waits for the Board to update its guidance document. Check each rule's `status`; do not say they are in effect unless the data says so. Some cities (San Diego) already have their own Zone 0 ordinance in effect.

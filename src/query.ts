@@ -55,19 +55,30 @@ export function toAnswer(r: Rule): RuleAnswer {
   };
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/^(city|county) of /, "").replace(/ (city|county)$/, "").trim();
+const norm = (s: string) => s.toLowerCase().replace(/\(?unincorporated\)?/g, "").replace(/[.,]/g, " ").replace(/\s+/g, " ").replace(/^(city|county) of /, "").replace(/ (city|county)$/, "").trim();
 
-// Find a place by free text ("Santa Rosa", "san diego", "Sonoma County", "ca.sonoma-county").
+// The level the user named, if any: "San Diego County" -> county, "City of Sonoma" -> city.
+function namedLevel(place: string): "city" | "county" | null {
+  const p = place.toLowerCase().trim();
+  if (/^county of\b|\bcounty\b|\(unincorporated\)|\bunincorporated\b/.test(p)) return "county";
+  if (/^city of\b|\bcity\b/.test(p)) return "city";
+  return null;
+}
+
+// Find a place by free text ("Santa Rosa", "City of San Diego", "Sonoma County", "ca.sonoma-county").
+// If the text names a level ("county", "city"), only places of that level match, so
+// "San Diego County" never resolves to the City of San Diego, and "Sonoma" never resolves to Sonoma County.
 export function findPlace(bundle: Bundle, place: string) {
+  const all = bundle.coverage.jurisdictions;
+  const byId = all.find((j) => j.id === place);
+  if (byId) return byId;
   const q = norm(place);
-  const cov = bundle.coverage.jurisdictions;
-  return (
-    cov.find((j) => j.id === place) ??
-    cov.find((j) => norm(j.name.replace(/\s*\(.*\)$/, "")) === q) ??
-    cov.find((j) => j.id.endsWith("." + q.replace(/\s+/g, "-"))) ??
-    cov.find((j) => j.level !== "state" && norm(j.name).includes(q)) ??
-    null
-  );
+  if (["california", "ca", "state", "statewide", "state of california"].includes(q)) return all.find((j) => j.id === "ca.state")!;
+  const level = namedLevel(place);
+  // A bare name ("Sonoma", "San Diego") means the city: counties need the word "county".
+  const cands = all.filter((j) => j.level === (level ?? "city"));
+  const name = (j: { name: string }) => norm(j.name.replace(/\s*\(.*\)$/, ""));
+  return cands.find((j) => name(j) === q) ?? null;
 }
 
 function matches(r: Rule, f: Filters): boolean {

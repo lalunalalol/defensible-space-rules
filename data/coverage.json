@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-10",
   "labels": {
-    "complete": "All defensible-space maintenance rules for this place that we know of are in the data, each quoted from its source.",
-    "partial": "Some rules are in the data; the gaps are listed. Do not answer as if the list were complete.",
+    "complete": "All defensible-space maintenance rules for this place in the listed sources are in the data, each quoted from its source. Known exclusions are listed in not_covered; mention them when relevant.",
+    "partial": "Some rules are in the data, and whole sources that may add maintenance rules were not reviewed (listed in not_covered). Do not answer as if the list were complete.",
     "not_covered": "Nothing researched yet. Say so; do not guess."
   },
   "jurisdictions": [
@@ -10,7 +10,7 @@
       "id": "ca.state",
       "name": "California (statewide)",
       "level": "state",
-      "status": "complete",
+      "status": "partial",
       "rule_file": "data/rules/ca/state.json",
       "last_verified": "2026-12-10",
       "covered": [
@@ -26,13 +26,14 @@
         "Building standards for new construction (Cal. Building Code ch. 7A / Wildland-Urban Interface Code)",
         "Insurance discounts (Cal. Code Regs. tit. 10, § 2644.9)",
         "PRC § 4291.3 (optional firebreaks up to 300 ft for listed facilities)"
-      ]
+      ],
+      "notes": "Marked partial because 14 CCR §§ 1299.04-1299.05 (additional clearance, alternative methods) are not yet in the data."
     },
     {
       "id": "ca.san-diego-city",
       "name": "City of San Diego",
       "level": "city",
-      "status": "complete",
+      "status": "partial",
       "rule_file": "data/rules/ca/san-diego-city.json",
       "last_verified": "2026-12-10",
       "covered": [

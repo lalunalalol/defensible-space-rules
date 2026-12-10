@@ -75,3 +75,16 @@ test("coverage lists labels and places", async () => {
   const out = await call("coverage", {});
   assert.ok(out.jurisdictions.some((j: { status: string }) => j.status === "not_covered"));
 });
+
+test("place matching respects city vs county", async () => {
+  const cases: [string, string | null][] = [
+    ["Santa Rosa", "ca.santa-rosa"], ["City of Santa Rosa", "ca.santa-rosa"], ["San Diego", "ca.san-diego-city"],
+    ["City of San Diego", "ca.san-diego-city"], ["Sonoma County", "ca.sonoma-county"], ["unincorporated Sonoma County", "ca.sonoma-county"],
+    ["San Diego County", null], ["City of Sonoma", null], ["Sonoma", null], ["Fresno", null], ["California", "ca.state"],
+  ];
+  for (const [place, id] of cases) {
+    const out = await call("rules_for_place", { place });
+    assert.equal(out.place.id, id, place);
+    if (id === null) assert.ok(out.rules.every((r: { id: string }) => r.id.startsWith("ca.state.")), place);
+  }
+});

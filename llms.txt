@@ -2,7 +2,7 @@
 
 > California wildfire defensible-space rules as open JSON data. Each rule has its zone (0-5, 5-30, 30-100 ft), who it applies to (SRA/LRA, fire hazard zone, new/existing building), the requirement, how binding it is (statute / regulation / emergency regulation / local ordinance / official guideline), whether it is in effect, caveats, an exact quote of the law, and the date it was last verified. By Inga Nakhmanson. Data CC-BY-4.0. Not legal advice.
 
-Status: v0.1 draft. Statewide rules plus City of San Diego, City of Santa Rosa, unincorporated Sonoma County (partial).
+Status: v0.1 draft. Statewide rules plus City of San Diego, City of Santa Rosa and unincorporated Sonoma County. Coverage is complete only for Santa Rosa; see data/coverage.json for gaps.
 
 ## Data
 - [State rules](data/rules/ca/state.json): California statewide rules, including Zone 0 (adopted, not yet confirmed in effect)

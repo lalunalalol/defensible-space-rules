@@ -1,0 +1,4 @@
+- Sources read (links):
+- [ ] Every quote is copied exactly from the source
+- [ ] `npm test` passes
+- [ ] `CHANGELOG.md` updated

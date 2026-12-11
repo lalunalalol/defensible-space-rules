@@ -3,6 +3,7 @@
 Data versions: patch = fixes and re-verification, minor = new rules or places, major = schema change.
 
 ## Unreleased (v0.1.0 draft)
+- Contributing guide, security policy, code owners, issue and pull request templates.
 - Rules: 76 statewide (PRC 4291, Gov 51182, Civ 1102.19, 14 CCR 1299.03, Zone 0 regulations as adopted, Board General Guidelines), City of San Diego (22), unincorporated Sonoma County (14), City of Santa Rosa (7).
 - Zone 0: OAL approved the Board's emergency regulations on 2026-11-30; rows are adopted_not_effective until the filing date is confirmed.
 - Findings (12 codes, with common checklist names as aliases), coverage per place, jurisdiction guide, docs/no-legal-basis.md.

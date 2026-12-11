@@ -52,9 +52,10 @@ The Board of Forestry's Zone 0 regulations were approved by the Office of Admini
 
 | Use | How |
 |---|---|
-| MCP server (4 tools) | `npx -y defensible-space-rules` (stdio; once published to npm). From a clone: `npm install && npm run package && node pkg/server.mjs`. Add `--http` for Streamable HTTP on `$PORT` at `/mcp`. Tools: `rules_for_place`, `explain_finding`, `cite`, `coverage` |
+| MCP server (4 tools) | `npx -y defensible-space-rules` (stdio; [npm](https://www.npmjs.com/package/defensible-space-rules), listed in the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.lalunalalol/defensible-space-rules) as `io.github.lalunalalol/defensible-space-rules`). From a clone: `npm install && npm run package && node pkg/server.mjs`. Add `--http` for Streamable HTTP on `$PORT` at `/mcp`. Tools: `rules_for_place`, `explain_finding`, `cite`, `coverage` |
 | Claude Skill | [`skill/SKILL.md`](skill/SKILL.md) |
 | Static JSON API | `npm run build` → `dist/api/v1/` (`places/<id>.json`, `rules/<id>.json`, `findings/<code>.json`, `coverage.json`), described in `dist/openapi.json` |
+| Hugging Face | [IngaNak/defensible-space-rules](https://huggingface.co/datasets/IngaNak/defensible-space-rules) (`rules.csv`, `rules.json`, `findings.json`, `coverage.json`) |
 | Whole dataset | `dist/rules.json`, `dist/rules.csv`, `dist/bundle.json`, `dist/llms-full.txt` |
 | Raw data | `data/rules/ca/*.json`, `data/findings.json`, `data/coverage.json`, `data/jurisdictions.json` |
 

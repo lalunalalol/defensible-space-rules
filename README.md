@@ -114,6 +114,10 @@ npm run fetch-sources      # re-download sources and update hashes (--only <id>)
 npm run check-sources      # compare live sources to stored hashes; exit 3 if anything changed
 ```
 
+## Contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately: [SECURITY.md](SECURITY.md).
+
 ## Cite
 
 > Nakhmanson, I. *defensible-space-rules: California defensible-space rules as open, cited data.* https://github.com/lalunalalol/defensible-space-rules

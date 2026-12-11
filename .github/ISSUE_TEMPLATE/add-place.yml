@@ -1,0 +1,18 @@
+name: Add my city or county
+description: Ask for local defensible-space rules to be added.
+labels: [new-place]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: City or county
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the local ordinance, if you know it
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (fire district, recent changes)

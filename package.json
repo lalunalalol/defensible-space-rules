@@ -1,7 +1,6 @@
 {
   "name": "defensible-space-rules",
   "version": "0.1.0",
-  "private": true,
   "description": "California defensible-space rules as open, cited, AI-ready data.",
   "author": "Inga Nakhmanson",
   "license": "CC-BY-4.0 AND Apache-2.0",
@@ -13,7 +12,10 @@
     "check-sources": "tsx scripts/fetch-sources.ts --check",
     "check-quotes": "tsx scripts/check-quotes.ts",
     "build": "tsx scripts/build.ts",
-    "mcp": "tsx mcp/server.ts"
+    "mcp": "tsx mcp/cli.ts",
+    "package": "tsx scripts/build.ts && esbuild mcp/cli.ts --bundle --platform=node --format=esm --target=node20 --outfile=pkg/server.mjs --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\" --log-level=warning",
+    "prepublishOnly": "npm test && npm run package",
+    "mcp:http": "tsx mcp/cli.ts --http"
   },
   "engines": {
     "node": ">=20"
@@ -27,5 +29,46 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "zod": "^4.6.7"
-  }
+  },
+  "mcpName": "io.github.lalunalalol/defensible-space-rules",
+  "keywords": [
+    "defensible-space",
+    "wildfire",
+    "california",
+    "fire-safety",
+    "zone-0",
+    "open-data",
+    "legal-data",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "homepage": "https://github.com/lalunalalol/defensible-space-rules",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lalunalalol/defensible-space-rules.git"
+  },
+  "bugs": "https://github.com/lalunalalol/defensible-space-rules/issues",
+  "bin": {
+    "defensible-space-rules": "pkg/server.mjs"
+  },
+  "exports": {
+    "./rules.json": "./dist/rules.json",
+    "./bundle.json": "./dist/bundle.json",
+    "./findings.json": "./dist/findings.json",
+    "./coverage.json": "./dist/coverage.json"
+  },
+  "files": [
+    "pkg/server.mjs",
+    "dist/bundle.json",
+    "dist/rules.json",
+    "dist/rules.csv",
+    "dist/findings.json",
+    "dist/coverage.json",
+    "dist/llms-full.txt",
+    "schema/",
+    "README.md",
+    "LICENSE",
+    "LICENSE-CODE",
+    "CHANGELOG.md"
+  ]
 }

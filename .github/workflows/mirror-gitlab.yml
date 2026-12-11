@@ -1,0 +1,26 @@
+name: mirror-gitlab
+# Pushes main and tags to a GitLab mirror. Needs repo secret GITLAB_TOKEN (project access token, write_repository)
+# and repo variable GITLAB_REPO (e.g. gitlab.com/<user>/defensible-space-rules). Does nothing until both are set.
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    if: ${{ vars.GITLAB_REPO != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Push to GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GITLAB_REPO: ${{ vars.GITLAB_REPO }}
+        run: |
+          [ -n "$GITLAB_TOKEN" ] || { echo "GITLAB_TOKEN not set"; exit 1; }
+          git push --force "https://oauth2:${GITLAB_TOKEN}@${GITLAB_REPO}.git" HEAD:main
+          git push --force --tags "https://oauth2:${GITLAB_TOKEN}@${GITLAB_REPO}.git"
